@@ -10,9 +10,18 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-import altair as alt
 import pandas as pd
 import streamlit as st
+
+# altair has no Python 3.14 wheel on Streamlit Cloud and fails to import there.
+# Keep the page usable: charts render when altair imports, otherwise we fall back
+# to st.metric / st.dataframe for the same numbers.
+try:  # noqa: E402
+    import altair as alt
+    HAVE_ALTAIR = True
+except Exception:  # noqa: BLE001
+    HAVE_ALTAIR = False
+    alt = None
 
 st.set_page_config(page_title="Evaluation", page_icon="📊", layout="wide")
 
@@ -113,6 +122,8 @@ def delta_text(name, new, old):
 
 def bar_with_labels(df, x, y, color=None, horizontal=False, fmt_str=".0%", height=260, sort=None):
     """Bar chart with value labels. df needs the columns named by x and y."""
+    if not HAVE_ALTAIR:
+        return None
     enc_color = color if color is not None else alt.value(TEAL)
     if horizontal:
         base = alt.Chart(df).encode(
@@ -210,20 +221,24 @@ with tab_overview:
             rows.append({"top": f"top {k}", "measure": "Right passage found", "value": df[f"hit@{k}"].mean()})
             rows.append({"top": f"top {k}", "measure": "All gold pages found", "value": df[f"page_recall@{k}"].mean()})
         long = pd.DataFrame(rows)
-        base = alt.Chart(long).encode(
-            x=alt.X("top:N", sort=None, title=None, axis=alt.Axis(labelAngle=0)),
-            xOffset="measure:N",
-            y=alt.Y("value:Q", title=None, scale=alt.Scale(domain=[0, 1.08]),
-                    axis=alt.Axis(format="%", values=[0, 0.25, 0.5, 0.75, 1])),
-        )
-        chart = (
-            base.mark_bar(cornerRadiusEnd=3).encode(
-                color=alt.Color("measure:N", scale=alt.Scale(domain=["Right passage found", "All gold pages found"],
-                                                             range=[TEAL, SLATE]),
-                                legend=alt.Legend(orient="bottom", title=None)))
-            + base.mark_text(dy=-8, fontSize=11).encode(text=alt.Text("value:Q", format=".0%"))
-        ).properties(height=290)
-        fit(st.altair_chart, chart)
+        if HAVE_ALTAIR:
+            base = alt.Chart(long).encode(
+                x=alt.X("top:N", sort=None, title=None, axis=alt.Axis(labelAngle=0)),
+                xOffset="measure:N",
+                y=alt.Y("value:Q", title=None, scale=alt.Scale(domain=[0, 1.08]),
+                        axis=alt.Axis(format="%", values=[0, 0.25, 0.5, 0.75, 1])),
+            )
+            chart = (
+                base.mark_bar(cornerRadiusEnd=3).encode(
+                    color=alt.Color("measure:N", scale=alt.Scale(domain=["Right passage found", "All gold pages found"],
+                                                                 range=[TEAL, SLATE]),
+                                   legend=alt.Legend(orient="bottom", title=None)))
+                + base.mark_text(dy=-8, fontSize=11).encode(text=alt.Text("value:Q", format=".0%"))
+            ).properties(height=290)
+            fit(st.altair_chart, chart)
+        else:
+            st.info("Charts require altair, which is not supported on this cloud's Python version. "
+                    "Metrics are shown as numbers above instead.")
 
     with right:
         st.markdown("**Where does the right passage land in the ranking?**")
@@ -235,16 +250,20 @@ with tab_overview:
 
         counts = df["first_rank"].apply(bucket).value_counts().reindex(RANK_ORDER, fill_value=0).reset_index()
         counts.columns = ["rank", "questions"]
-        base = alt.Chart(counts).encode(
-            x=alt.X("rank:N", sort=RANK_ORDER, title="Rank of the first relevant chunk", axis=alt.Axis(labelAngle=0)),
-            y=alt.Y("questions:Q", title="Questions", axis=alt.Axis(tickMinStep=1)),
-        )
-        chart = (
-            base.mark_bar(cornerRadiusEnd=3).encode(
-                color=alt.Color("rank:N", scale=alt.Scale(domain=RANK_ORDER, range=RANK_COLORS), legend=None))
-            + base.mark_text(dy=-8, fontSize=11).encode(text="questions:Q")
-        ).properties(height=290)
-        fit(st.altair_chart, chart)
+        if HAVE_ALTAIR:
+            base = alt.Chart(counts).encode(
+                x=alt.X("rank:N", sort=RANK_ORDER, title="Rank of the first relevant chunk", axis=alt.Axis(labelAngle=0)),
+                y=alt.Y("questions:Q", title="Questions", axis=alt.Axis(tickMinStep=1)),
+            )
+            chart = (
+                base.mark_bar(cornerRadiusEnd=3).encode(
+                    color=alt.Color("rank:N", scale=alt.Scale(domain=RANK_ORDER, range=RANK_COLORS), legend=None))
+                + base.mark_text(dy=-8, fontSize=11).encode(text="questions:Q")
+            ).properties(height=290)
+            fit(st.altair_chart, chart)
+        else:
+            st.info("Charts require altair, which is not supported on this cloud's Python version. "
+                    "Metrics are shown as numbers above instead.")
 
     left, right = st.columns(2)
     with left:
@@ -252,9 +271,13 @@ with tab_overview:
         by_type = df.groupby("type")[f"hit@{main_k}"].agg(["mean", "count"]).reset_index()
         by_type["label"] = by_type["type"] + " (" + by_type["count"].astype(str) + ")"
         by_type = by_type.rename(columns={"mean": "rate"}).sort_values("rate")
-        chart = bar_with_labels(by_type, "label", "rate", horizontal=True,
-                                height=max(150, 44 * len(by_type)), sort=list(by_type["label"]))
-        fit(st.altair_chart, chart)
+        if HAVE_ALTAIR:
+            chart = bar_with_labels(by_type, "label", "rate", horizontal=True,
+                                    height=max(150, 44 * len(by_type)), sort=list(by_type["label"]))
+            fit(st.altair_chart, chart)
+        else:
+            st.info("Charts require altair, which is not supported on this cloud's Python version. "
+                    "Metrics are shown as numbers above instead.")
     with right:
         st.markdown(f"**Hit@{main_k} by source document**")
         df["_source"] = df["gold"].apply(lambda g: g[0]["source"] if g else "unknown")
@@ -264,9 +287,13 @@ with tab_overview:
         shared = shared[: shared.rfind(" ") + 1]  # cut on a word boundary
         by_src["label"] = [(t[len(shared):] or t) + f" ({n})" for t, n in zip(stems, by_src["count"])]
         by_src = by_src.rename(columns={"mean": "rate"}).sort_values("rate")
-        chart = bar_with_labels(by_src, "label", "rate", horizontal=True,
-                                height=max(150, 44 * len(by_src)), sort=list(by_src["label"]))
-        fit(st.altair_chart, chart)
+        if HAVE_ALTAIR:
+            chart = bar_with_labels(by_src, "label", "rate", horizontal=True,
+                                    height=max(150, 44 * len(by_src)), sort=list(by_src["label"]))
+            fit(st.altair_chart, chart)
+        else:
+            st.info("Charts require altair, which is not supported on this cloud's Python version. "
+                    "Metrics are shown as numbers above instead.")
 
     # ---- answer charts ----
     if has_answers:
@@ -282,9 +309,13 @@ with tab_overview:
             if not oos.empty:
                 checks.append(("Out-of-scope refused", oos["refused"].mean()))
             order = [c[0] for c in checks]
-            chart = bar_with_labels(pd.DataFrame(checks, columns=["check", "rate"]), "check", "rate",
-                                    horizontal=True, height=max(150, 44 * len(checks)), sort=order)
-            fit(st.altair_chart, chart)
+            if HAVE_ALTAIR:
+                chart = bar_with_labels(pd.DataFrame(checks, columns=["check", "rate"]), "check", "rate",
+                                        horizontal=True, height=max(150, 44 * len(checks)), sort=order)
+                fit(st.altair_chart, chart)
+            else:
+                st.info("Charts require altair, which is not supported on this cloud's Python version. "
+                        "Metrics are shown as numbers above instead.")
 
         with right:
             if has_judge:
@@ -294,18 +325,22 @@ with tab_overview:
                                                               0.0: "Missed"})
                 tmp["Score"] = tmp["correctness"].astype(int).map({0: "0 wrong", 1: "1 partial", 2: "2 correct"})
                 grouped = tmp.groupby(["Retrieval", "Score"]).size().reset_index(name="questions")
-                chart = alt.Chart(grouped).mark_bar(cornerRadiusEnd=3).encode(
-                    y=alt.Y("Retrieval:N", title=None, sort=[f"Found in top {main_k}", "Missed"], axis=alt.Axis(labelLimit=200)),
-                    x=alt.X("questions:Q", title="Questions", axis=alt.Axis(tickMinStep=1)),
-                    color=alt.Color("Score:N",
-                                    scale=alt.Scale(domain=["0 wrong", "1 partial", "2 correct"],
-                                                    range=[RUST, AMBER, TEAL]),
-                                    legend=alt.Legend(orient="bottom", title=None)),
-                    tooltip=["Retrieval", "Score", "questions"],
-                ).properties(height=190)
-                fit(st.altair_chart, chart)
-                st.caption("Wrong answers when the passage was found point to the prompt or the model. "
-                           "Wrong answers when it was missed point to retrieval.")
+                if HAVE_ALTAIR:
+                    chart = alt.Chart(grouped).mark_bar(cornerRadiusEnd=3).encode(
+                        y=alt.Y("Retrieval:N", title=None, sort=[f"Found in top {main_k}", "Missed"], axis=alt.Axis(labelLimit=200)),
+                        x=alt.X("questions:Q", title="Questions", axis=alt.Axis(tickMinStep=1)),
+                        color=alt.Color("Score:N",
+                                        scale=alt.Scale(domain=["0 wrong", "1 partial", "2 correct"],
+                                                        range=[RUST, AMBER, TEAL]),
+                                        legend=alt.Legend(orient="bottom", title=None)),
+                        tooltip=["Retrieval", "Score", "questions"],
+                    ).properties(height=190)
+                    fit(st.altair_chart, chart)
+                    st.caption("Wrong answers when the passage was found point to the prompt or the model. "
+                               "Wrong answers when it was missed point to retrieval.")
+                else:
+                    st.info("Charts require altair, which is not supported on this cloud's Python version. "
+                            "Metrics are shown as numbers above instead.")
             else:
                 st.info("Run with `--judge` to grade the answers and see where errors come from.")
 
@@ -416,33 +451,37 @@ with tab_compare:
                 rows.append({"top": f"top {k}", "run": "Baseline", "value": before[f"hit@{k}"].mean()})
                 rows.append({"top": f"top {k}", "run": "Selected run", "value": now[f"hit@{k}"].mean()})
             long = pd.DataFrame(rows)
-            base = alt.Chart(long).encode(
-                x=alt.X("top:N", sort=None, title=None, axis=alt.Axis(labelAngle=0)),
-                xOffset="run:N",
-                y=alt.Y("value:Q", title=None, scale=alt.Scale(domain=[0, 1.08]),
-                        axis=alt.Axis(format="%", values=[0, 0.25, 0.5, 0.75, 1])),
-            )
-            chart = (
-                base.mark_bar(cornerRadiusEnd=3).encode(
-                    color=alt.Color("run:N", scale=alt.Scale(domain=["Baseline", "Selected run"], range=[SLATE, TEAL]),
-                                    legend=alt.Legend(orient="bottom", title=None)))
-                + base.mark_text(dy=-8, fontSize=11).encode(text=alt.Text("value:Q", format=".0%"))
-            ).properties(height=280)
-            fit(st.altair_chart, chart)
+            if HAVE_ALTAIR:
+                base = alt.Chart(long).encode(
+                    x=alt.X("top:N", sort=None, title=None, axis=alt.Axis(labelAngle=0)),
+                    xOffset="run:N",
+                    y=alt.Y("value:Q", title=None, scale=alt.Scale(domain=[0, 1.08]),
+                            axis=alt.Axis(format="%", values=[0, 0.25, 0.5, 0.75, 1])),
+                )
+                chart = (
+                    base.mark_bar(cornerRadiusEnd=3).encode(
+                        color=alt.Color("run:N", scale=alt.Scale(domain=["Baseline", "Selected run"], range=[SLATE, TEAL]),
+                                        legend=alt.Legend(orient="bottom", title=None)))
+                    + base.mark_text(dy=-8, fontSize=11).encode(text=alt.Text("value:Q", format=".0%"))
+                ).properties(height=280)
+                fit(st.altair_chart, chart)
 
-            # questions whose retrieval changed
-            k_cmp = 5 if 5 in common_ks else common_ks[-1]
-            merged = df[["id", "question", f"hit@{k_cmp}"]].merge(
-                df_old[["id", f"hit@{k_cmp}"]], on="id", suffixes=("_new", "_old"))
-            fixed = merged[(merged[f"hit@{k_cmp}_new"] == 1) & (merged[f"hit@{k_cmp}_old"] == 0)]
-            broken = merged[(merged[f"hit@{k_cmp}_new"] == 0) & (merged[f"hit@{k_cmp}_old"] == 1)]
-            st.subheader(f"Questions that changed (top {k_cmp})")
-            c1, c2 = st.columns(2)
-            with c1:
-                st.markdown(f"**Now found, was missed ({len(fixed)})**")
-                for _, r in fixed.iterrows():
-                    st.write(f"{r['id']}: {r['question']}")
-            with c2:
-                st.markdown(f"**Now missed, was found ({len(broken)})**")
-                for _, r in broken.iterrows():
-                    st.write(f"{r['id']}: {r['question']}")
+                # questions whose retrieval changed
+                k_cmp = 5 if 5 in common_ks else common_ks[-1]
+                merged = df[["id", "question", f"hit@{k_cmp}"]].merge(
+                    df_old[["id", f"hit@{k_cmp}"]], on="id", suffixes=("_new", "_old"))
+                fixed = merged[(merged[f"hit@{k_cmp}_new"] == 1) & (merged[f"hit@{k_cmp}_old"] == 0)]
+                broken = merged[(merged[f"hit@{k_cmp}_new"] == 0) & (merged[f"hit@{k_cmp}_old"] == 1)]
+                st.subheader(f"Questions that changed (top {k_cmp})")
+                c1, c2 = st.columns(2)
+                with c1:
+                    st.markdown(f"**Now found, was missed ({len(fixed)})**")
+                    for _, r in fixed.iterrows():
+                        st.write(f"{r['id']}: {r['question']}")
+                with c2:
+                    st.markdown(f"**Now missed, was found ({len(broken)})**")
+                    for _, r in broken.iterrows():
+                        st.write(f"{r['id']}: {r['question']}")
+            else:
+                st.info("Charts require altair, which is not supported on this cloud's Python version. "
+                        "Metrics are shown as numbers above instead.")
