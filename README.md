@@ -112,6 +112,22 @@ python evaluate.py --course "culture digitale" --generate --judge --sleep 5
 
 Then open the **Evaluation** page in the Streamlit app to view Hit@K charts, per-question results, and run comparisons.
 
+## Example dataset (`eval_questions.json`)
+
+Included in the repo as a ready-to-run example for the **culture digitale** course:
+
+- **30 answerable questions** — types: definition, list, comparison, procedure, table
+- **3 out-of-scope questions** — U1 (DAX syntax), U2 (Microsoft 365 price), U3 (2022 World Cup winner)
+- Each answerable question has a **reference answer** and **gold passage** (source PDF + page number)
+
+> ⚠️ The referenced PDFs live in `courses/culture digitale/`, which is **not committed** (see `.gitignore`). Add your own course PDFs locally before running the evaluation, or duplicate and edit `eval_questions.json` to match your course's files and page numbers.
+
+To evaluate against a different course, copy `eval_questions.json` to `eval_securite.json` (or any name), update the `source` and `page` in each `gold` entry to point at that course's PDFs, then run:
+
+```bash
+python evaluate.py --course "Securite" --dataset eval_securite.json
+```
+
 ## What the evaluation measures
 
 - **Hit@K** — is the right passage in the top K retrieved chunks?
