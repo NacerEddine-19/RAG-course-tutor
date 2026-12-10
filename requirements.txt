@@ -18,7 +18,9 @@ pandas>=2.2,<3.0              # pandas 2.2+ supports NumPy 2.x
 pyarrow>=17                     # chromadb / sentence-transformers dep; needs NumPy 2.x
 
 # OCR fallback for scanned/image-only PDF pages
-# Requires system tesseract (tesseract-ocr) and poppler (pdf2image)
+# Requires system tesseract (tesseract-ocr) and poppler (pdf2image).
+# Pillow removed: it has no prebuilt wheel for Python 3.14 on Streamlit Cloud,
+# which broke pip install. OCR is a lazy fallback and not needed for courses
+# whose PDFs already have extractable text.
 pytesseract>=0.3.10
 pdf2image>=1.17.0
-Pillow>=10.0,<11.0
