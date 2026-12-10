@@ -10,6 +10,7 @@ from functools import lru_cache
 from pathlib import Path
 
 import chromadb
+import streamlit as st
 from dotenv import load_dotenv
 from openai import OpenAI
 from pypdf import PdfReader
@@ -94,11 +95,15 @@ def get_db():
 def get_llm():
     api_key = os.getenv("LLM_API_KEY")
     if not api_key:
+        # Streamlit Community Cloud secrets: add them via Settings → Secrets UI.
+        api_key = st.secrets.get("LLM_API_KEY")
+    if not api_key:
         msg = "LLM_API_KEY is missing. Copy env.example to .env and fill it in."
         print(f"[RAG] {msg}")
         raise RuntimeError(msg)
+    base_url = os.getenv("LLM_BASE_URL") or st.secrets.get("LLM_BASE_URL")
     try:
-        return OpenAI(base_url=os.getenv("LLM_BASE_URL"), api_key=api_key)
+        return OpenAI(base_url=base_url, api_key=api_key)
     except Exception as exc:
         msg = f"Failed to create OpenAI client: {exc}"
         print(f"[RAG] {msg}")

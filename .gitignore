@@ -11,8 +11,11 @@ __pycache__/
 chroma_db/
 eval_results/
 
-# Streamlit
-.streamlit/
+# Streamlit theme — committed so Streamlit Cloud applies it
+!.streamlit/config.toml
+
+# Streamlit secrets — never commit real keys; add via the Streamlit Cloud UI
+.streamlit/secrets.toml
 
 # OS
 Thumbs.db
@@ -22,5 +25,5 @@ Thumbs.db
 .claude/
 .agents/
 
-# Course PDFs — add your own locally
-courses/
+# Course PDFs are committed so the demo course ships with the repo.
+# Add more courses locally under courses/<name>/.
