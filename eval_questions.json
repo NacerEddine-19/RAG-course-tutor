@@ -1,0 +1,439 @@
+{
+  "description": "30 answerable questions + 3 out-of-scope questions for the 'culture digitale' course (Module M12). Each answerable question has a reference answer and the exact gold passage(s) (PDF file, page number, page text).",
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "definition",
+      "question": "Quelle est la différence entre l'Internet et le Web ?",
+      "reference_answer": "L'Internet est un réseau mondial d'ordinateurs connectés entre eux qui communiquent grâce à des protocoles (comme TCP/IP). Le Web (World Wide Web) est un service sur Internet : un système de consultation de pages reliées par des liens hypertextes, accessibles via des navigateurs web (Chrome, Firefox, Safari).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 12,
+          "text": "intro ● quelle différence entre l’Internet et le Web? L’Internet est un réseau mondial d’ordinateurs connectés entre eux qui communiquent grâce à des protocoles (comme TCP/IP). IP : internet protocol Le Web (World Wide Web) = Un service sur Internet . Le Web est un système de consultation de documents (pages) reliés entre eux par des liens hypertextes et accessibles via des navigateurs web (Chrome, Firefox, Safari…). ● Systèmes d’exploitation : Les systèmes populaires : Windows (Microsoft)-macOS (Apple)-Linux –mandriva – ubuntu – kali linux… 12"
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "type": "list",
+      "question": "Quels sont les avantages de la virtualisation ?",
+      "reference_answer": "Économie de coûts (moins de matériel), meilleure utilisation des ressources (un serveur héberge plusieurs services), sécurité grâce à l'isolation des machines virtuelles, souplesse (cloner, sauvegarder, déplacer une VM) et tests sans risque sans impacter le système principal.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 13,
+          "text": "intro ● Notion de virtualisation La virtualisation est une technologie qui permet d’exécuter plusieurs systèmes d’exploitation ou applications sur une seule machine physique, en créant des environnements virtuels indépendants appelés machines virtuelles (VM). ● Avantages de la virtualisation ✅ Économie de coûts (moins de matériel à acheter) ✅ Meilleure utilisation des ressources (un seul serveur peut héberger plusieurs services) ✅ Sécurité (isolation des systèmes : si une VM est infectée, les autres sont protégées) ✅ Souplesse (on peut cloner, sauvegarder, déplacer facilement une VM) ✅ Tests sans risque (on peut tester un logiciel dans une VM sans impacter le système principal) 13"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "type": "list",
+      "question": "Quels sont les trois types de données et un exemple de chacun ?",
+      "reference_answer": "Données structurées (tables de bases de données, tableau Excel), données non structurées (emails, vidéos, images) et données semi-structurées (fichiers XML ou JSON).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 16,
+          "text": "intro ● Stockage et données Le stockage et les données sont des concepts essentiels en informatique, particulièrement dans la gestion, l’organisation et la protection des informations. En informatique, une donnée est toute information qui peut être collectée, traitée, stockée et analysée. Les données peuvent être sous diverses formes, comme des textes, des nombres, des images, des vidéos, des son… et plus encore. ● Types de données :  Données structurées : Ce sont des données organisées dans des formats prédéfinis, tels que des tables de bases de données (ex : un tableau Excel).  Données non structurées : Ce sont des données sans organisation fixe (ex : des emails, des vidéos, des images).  Données semi-structurées : Elles sont partiellement organisées mais pas complètement (ex : fichiers XML ou JSON). 16"
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "type": "definition",
+      "question": "À quoi sert le format JSON ?",
+      "reference_answer": "JSON (JavaScript Object Notation) est un format léger pour représenter, stocker et échanger des données structurées. Il sert surtout à transmettre des données entre un serveur et un client (par exemple une application web) et il est très utilisé dans les API REST, les services web et les applications mobiles.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 18,
+          "text": "intro Exemple fichier json (JavaScript Object Notation) 18 { \"bibliotheque\": [ { \"titre\": \"Le Petit Prince\", \"auteur\": \"Antoine de Saint-Exupéry\", \"annee\": 1943, \"langue\": \"Français\" }, { \"titre\": \"1984\", \"auteur\": \"George Orwell\", \"annee\": 1949, \"langue\": \"Anglais\" } ] } Le format JSON est un format léger et très utilisé pour représenter, stocker et échanger des données structurées. Objecifs d’un fichier JSON : JSON est principalement utilisé pour transmettre des données entre un serveur et un client (ex. : une application web).Très utilisé dans les API REST, les services web, les applications mobiles, etc."
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "type": "comparison",
+      "question": "Quels sont les trois types de cloud et en quoi diffèrent-ils ?",
+      "reference_answer": "Cloud public : ressources partagées entre plusieurs utilisateurs (ex. Google Cloud, AWS). Cloud privé : réservé à une seule entreprise ou organisation. Cloud hybride : combinaison du public et du privé.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 21,
+          "text": "intro tertiaire (Cloud, NAS) : ● Le Cloud Computing, ou informatique en nuage, est une technologie qui permet d’accéder à des ressources informatiques (serveurs, stockage, logiciels, bases de données...) via Internet, sans avoir besoin de posséder ces ressources physiquement chez soi ou dans son entreprise. 21 Type de Cloud Description Public Ressources partagées entre plusieurs utilisateurs (ex : Google Cloud, AWS) Privé Cloud réservé à une seule entreprise ou organisation Hybride Combinaison des deux (public + privé)"
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "type": "comparison",
+      "question": "Quelle est la différence entre SaaS, PaaS et IaaS ?",
+      "reference_answer": "SaaS (Software as a Service) : le client ne gère rien, le fournisseur gère tout (Gmail, Dropbox, Microsoft 365). PaaS (Platform as a Service) : le client gère ses applications et données, le fournisseur gère l'OS, les serveurs et le réseau (Google App Engine, Heroku). IaaS (Infrastructure as a Service) : le client gère l'OS, les applications et les données, le fournisseur gère le matériel, la virtualisation et le réseau (AWS EC2, Microsoft Azure).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 22,
+          "text": "intro ● Les modèles de Cloud Computing 22 Modèle Signification Ce que vous gérez Ce que le fournisseur gère Exemple SaaS Software as a Service Rien Tout (appli, données, infra) Gmail, Dropbox, Microsoft 365 PaaS Platform as a Service Vos applications, données OS, serveurs, réseau, etc. Google App Engine, Heroku IaaS Infrastructure as a Service Système d’exploitation, applis, données Matériel, virtualisation, réseau AWS EC2, Microsoft Azure"
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "type": "definition",
+      "question": "Qu'est-ce que le phishing ?",
+      "reference_answer": "Le phishing (hameçonnage) est une technique de cyberattaque utilisée pour tromper les internautes afin de leur voler des informations personnelles : identifiants (email, banque), mots de passe, numéros de carte bancaire et données confidentielles.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 29,
+          "text": "intro ● Sécurité informatique :  Mettre à jour ses logiciels (Systèmes d’exploitation (Windows, macOS, Linux).Applications (navigateur, antivirus, logiciels bureautiques).Firmware (routeur, imprimantes…).  Utiliser un antivirus et un pare-feu (Choisir un antivirus reconnu (Bitdefender, Kaspersky, Norton…).Activer et configurer le pare-feu de votre système ou de votre routeur - Éviter les antivirus gratuits douteux ou non mis à jour.)  Faire attention au phishing et aux pièces jointes Le phishing (ou hameçonnage en français) est une technique de cyberattaque utilisée pour tromper les internautes afin de leur voler des informations personnelles : identifiants (email, banque…)- mots de passe - numéros de carte bancaire - données confidentielles 29"
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "type": "list",
+      "question": "À quoi sert Kaspersky Security Center ?",
+      "reference_answer": "C'est une console centralisée de gestion de la sécurité, développée par Kaspersky Lab, pour administrer, surveiller et protéger les postes, serveurs et terminaux d'un réseau d'entreprise : déploiement centralisé des produits Kaspersky, surveillance de la sécurité du parc, mise à jour des bases antivirus à distance, analyse des incidents et rapports, application de stratégies (ex. blocage des périphériques USB), gestion des correctifs Windows et contrôle d'accès aux applications et au Web.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 30,
+          "text": "intro ● Sécurité informatique :  Cas d’utilisation d’un antivirus kasperskey security center Kaspersky Security Center (KSC) est une console centralisée de gestion de la sécurité informatique développée par Kaspersky Lab. Elle permet d’administrer, surveiller et protéger les postes de travail, serveurs, et autres terminaux (ordinateurs, mobiles, etc.) dans un réseau d’entreprise. 30"
+        },
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 31,
+          "text": "intro ● Sécurité informatique :  À quoi sert Kaspersky Security Center ? ● Déploiement centralisé de produits Kaspersky (antivirus, endpoint security…) ● Surveillance de l’état de sécurité de tout le parc informatique ● Mise à jour des bases antivirus et des logiciels à distance ● Analyse des incidents, des vulnérabilités et génération de rapports ● Application de stratégies de sécurité (ex. : blocage de périphériques USB) ● Gestion des correctifs et des mises à jour Windows ● Contrôle d'accès aux applications et au Web 31"
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "type": "definition",
+      "question": "Comment fonctionne le RAID 5 et combien de disques faut-il au minimum ?",
+      "reference_answer": "Les données sont réparties sur plusieurs disques (comme en RAID 0) et une parité (information de redondance) est également stockée. Il faut au moins 3 disques et le niveau de sécurité des données est correct.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 35,
+          "text": "RAID 35 ● RAID 0 : Les données sont divisées en petits blocs et réparties de manière égale sur tous les disques. ● RAID 1 : Les mêmes données sont copiées identiquement sur deux disques. Chaque disque contient une réplique exacte des données. ● RAID 5 : Les données sont réparties sur plusieurs disques (comme RAID 0), mais une parité (information de redondance) est également stockée ● RAID 10 : Les données sont miroirées (RAID 1), puis réparties sur des disques supplémentaires (RAID 0) pour augmenter la performance."
+        },
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 38,
+          "text": "RAID 38 ● RAID 5 : Les données sont réparties sur plusieurs disques (comme RAID 0), mais une parité (information de redondance) est également stockée  Nombre de disques nécessaires : Au moins 3  Sécurité des données : CORRECTE"
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "type": "table",
+      "question": "Quelle version de Microsoft Office a introduit l'interface « Ruban » et le format .docx ?",
+      "reference_answer": "Office 2007 (sorti en 2007, pour Windows XP SP2 et plus).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 41,
+          "text": "Version de microsoft office 41 Version Année de sortie Systèmes pris en charge Particularités Office 95 1995 Windows 95 Première version 32 bits Office 97 1996 Windows 95/NT Introduction de la barre d'outils Office Assistant Office 2000 1999 Windows 95 à 2000 Première version avec support Web étendu Office XP (2002) 2001 Windows 98 à XP Fonctionnalités de récupération automatique Office 2003 2003 Windows 2000 à XP Introduction de OneNote, thème bleuté Office 2007 2007 Windows XP SP2 et + Nouvelle interface \"Ruban\", format .docx Office 2010 2010 Windows XP à 7 Fonctionnalité de coédition en ligne Office 2013 2013 Windows 7 à 10 Interface plus épurée, intégration Cloud (OneDrive) Office 2016 2015 Windows 7 à 11, macOS Coédition en temps réel Office 2019 2018 Windows 10+, macOS Version hors abonnement avec mises à jour limitées Office 2021 2021 Windows 10+, macOS Monterey+ Dernière version autonome \"perpétuelle\" Office 2024 (nouvelle) 2024 Windows 10/11, macOS Interface modernisée, meilleure intégration IA locale Microsoft 365 (anciennement Office 365) Depuis 2011 Windows/macOS/web/mobile Service par abonnement avec mises à jour continues et IA Copilot intégrée (2023–2025)"
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "type": "table",
+      "question": "Quelles formules Excel permettent de calculer une somme, une moyenne et de faire un test conditionnel ?",
+      "reference_answer": "=SOMME(A1:A10) pour la somme, =MOYENNE(A1:A5) pour la moyenne et =SI(A1>10; \"OK\"; \"Non\") pour la fonction conditionnelle.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 53,
+          "text": "Opération arithmétique EXCEL 53 Formule Description =A1+B1 Addition =A1*B1 Multiplication =MOYENNE(A1:A5) Moyenne =SOMME(A1:A10) Somme =SI(A1>10; \"OK\"; \"Non\") Fonction conditionnelle"
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "type": "definition",
+      "question": "À quoi sert un tableau croisé dynamique dans Excel ?",
+      "reference_answer": "Il permet de résumer des données complexes en croisant les lignes, les colonnes et les valeurs.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 54,
+          "text": "Outils d’analyse EXCEL 54 Outils d’analyse ▶ Tri et filtres •Trier de A à Z / Z à A •Appliquer des filtres pour n’afficher que certains résultats ▶Graphiques •Sélectionner les données •Insertion > Graphique (colonne, courbe, secteur, etc.) ▶Tableau croisé dynamique •Résumer des données complexes •Permet de croiser lignes/colonnes/valeurs"
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "type": "list",
+      "question": "Quelles sont les caractéristiques du Web 2.0 ?",
+      "reference_answer": "Plateformes interactives et collaboratives, technologies comme AJAX pour des pages dynamiques, expansion des réseaux sociaux, blogs, forums et partage de contenu (YouTube, Facebook, Wikipédia), émergence du commerce en ligne et des applications web, et un utilisateur acteur clé qui crée du contenu et interagit en temps réel.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 68,
+          "text": "Web 2.0 ● Apparition de plateformes interactives et collaboratives. ● Développement de technologies comme AJAX permettant des pages web dynamiques. ● Expansion des réseaux sociaux, blogs, forums et partage de contenu (YouTube, Facebook, Wikipédia…). ● Émergence du commerce en ligne et des applications web. ● L’utilisateur devient un acteur clé, créant du contenu et interagissant en temps réel. 68"
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "type": "list",
+      "question": "Qu'est-ce que l'Internet des objets (IoT) et quels sont des exemples d'applications ?",
+      "reference_answer": "Un réseau d'objets physiques connectés à Internet, capables de collecter, échanger et analyser des données sans intervention humaine. Exemples : maison intelligente (ampoules connectées, thermostats, assistants vocaux), santé connectée (montres et bracelets), villes intelligentes (feux intelligents, gestion de l'énergie), Industrie 4.0 et voitures connectées.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 71,
+          "text": "Web 3.0 Internet des objets IOT : L'Internet des Objets (IoT) désigne un réseau d'objets physiques connectés à Internet, capables de collecter, échanger et analyser des données sans intervention humaine. Exemples d’applications de l’IoT ✅ Maison intelligente (Smart Home) → Ampoules connectées, thermostats, assistants vocaux (Alexa, Google Home). ✅ Santé connectée → Montres et bracelets fitness (suivi du rythme cardiaque, sommeil). ✅ Villes intelligentes (Smart Cities) → Feux de circulation intelligents, gestion de l’énergie. ✅ Industrie 4.0 → Machines connectées pour optimiser la production. ✅ Voitures connectées → Véhicules autonomes, maintenance prédictive. 71"
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "type": "procedure",
+      "question": "Quelles sont les étapes de création d'un projet de site web ?",
+      "reference_answer": "Définition du besoin, étude de faisabilité, conception, planification, développement (implémentation), tests et validation, déploiement, puis maintenance et évolution.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 74,
+          "text": "intro ● Etapes de création d’un projet de site web 74 Période objectifs livrable Définition du besoin Comprendre et formaliser ce que le client/utilisateur final attend du projet. Cahier des charges, expression des besoins, spécifications fonctionnelles générales Étude de faisabilité Vérifier si le projet est réalisable d’un point de vue technique, humain, financier et temporel Rapport de faisabilité, estimation des coûts et des délais Conception Définir l’architecture et les spécifications détaillées du système. Spécifications fonctionnelles détaillées, diagrammes UML, modèles de données. Planification Organiser les ressources, les tâches et le calendrier. Planning de développement (Gantt, PERT), répartition des tâches (WBS), gestion des risques. Développement (ou implémentation) Coder le logiciel selon les spécifications. Code source, documentation technique, tests unitaires. Tests et validation Vérifier que le logiciel fonctionne correctement et correspond aux besoins. Rapports de test, bug tracking, validation client. Déploiement Mettre en production le logiciel. Version stable du logiciel, procédures de déploiement. Maintenance et évolution Corriger les bugs, améliorer le système, faire évoluer le produit. Mises à jour, documentation actualisée, rapports de suivi."
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "type": "procedure",
+      "question": "Quelles sont les trois phases de modélisation de la méthode Merise et de quoi se compose le MCD ?",
+      "reference_answer": "MCD (Modèle Conceptuel des Données), MLD (Modèle Logique des Données) puis MPD (Modèle Physique des Données), avant l'implémentation dans un SGBD. Le MCD se compose d'entités, d'associations, d'attributs et de cardinalités.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 75,
+          "text": "Modélisation de la base de données ● Merise : méthode d’étude et de réalisation informatique pour les système d’entreprise ● La méthodologie Merise est une méthode d’analyse et de conception très utilisée pour structurer des systèmes d’information, notamment les bases de données. Elle repose sur une séparation claire des phases, de l’analyse du besoin à la conception technique. 75 ░ ANALYSE │ └─> MCD (Modèle Conceptuel des Données) ↓ └─> MLD (Modèle Logique des Données) ↓ └─> MPD (Modèle Physique des Données) ↓ ░ Implémentation dans un SGBD (SQL, etc.)"
+        },
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 76,
+          "text": "Modélisation de la base de données ● Phase de Merise : Modèle Conceptuel des Données (MCD) Composants : Entités : objets ou concepts (ex. Client, Commande, Produit) Associations : relations entre entités (ex. \"Passe\", \"Contient\") Attributs : propriétés des entités (ex. nom, date) Cardinalités : règles (1,n ; 0,n ; etc.) 76"
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "type": "table",
+      "question": "Quelles commandes SQL permettent de créer une table, d'ajouter, de lire, de modifier et de supprimer des données ?",
+      "reference_answer": "CREATE TABLE pour créer des tables, INSERT INTO pour ajouter, SELECT pour lire, UPDATE pour modifier et DELETE pour supprimer ; ALTER TABLE et DROP TABLE servent à gérer la structure.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 78,
+          "text": "Modélisation de la base de données ● SQL : (Langage de requête structuré) (structured query language)st un langage informatique utilisé pour interagir avec des bases de données relationnelles. 78 Action Commande SQL associée 📄 Créer des tables CREATE TABLE ➕ Ajouter des données INSERT INTO 🔍 Lire des données SELECT ✏️ Modifier des données UPDATE ❌ Supprimer des données DELETE 🔧 Gérer la structure ALTER TABLE, DROP TABLE"
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "type": "comparison",
+      "question": "Quelle est la différence entre WordPress.com et WordPress.org ?",
+      "reference_answer": "WordPress.com est hébergé par WordPress : plus simple mais moins flexible. WordPress.org est auto-hébergé : plus de liberté et de personnalisation.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 97,
+          "text": "Choix de version de wordpress ● Deux versions :WordPress.com : Hébergé par WordPress, plus simple mais moins flexible. ● WordPress.org : Auto-hébergé, plus de liberté et personnalisation. 97"
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "type": "procedure",
+      "question": "Quelles sont les deux façons d'installer WordPress ?",
+      "reference_answer": "Option A, installation locale (XAMPP, MAMP ou LAMP) pour tester ou développer : télécharger WordPress, extraire les fichiers dans htdocs, créer une base de données via phpMyAdmin, puis accéder à localhost/nom_du_dossier et suivre l'assistant. Option B, installation chez un hébergeur : acheter un nom de domaine et un hébergement, créer une base MySQL via cPanel, envoyer les fichiers par FTP (FileZilla), puis lancer l'installation via l'URL du site.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 100,
+          "text": "Installation wordpress 100 Option A : Installation locale (pour tester ou développer) •Outils requis : XAMPP, MAMP, ou LAMP. •Étapes : 1.Télécharger WordPress depuis wordpress.org. 2.Extraire les fichiers dans le dossier htdocs (XAMPP) ou équivalent. 3.Créer une base de données via phpMyAdmin. 4.Accéder à localhost/nom_du_dossier dans le navigateur et suivre l'assistant d'installation."
+        },
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 101,
+          "text": "Installation wordpress chez un hebergeur 101 Option B : Installation sur un hébergeur web 1.2 Installation en ligne Acheter un nom de domaine et un hébergement web compatible wordpress(ex: OVH, o2switch, Hostinger). Accéder au cPanel et créer une base de données MySQL. Envoyer les fichiers WordPress via FTP (FileZilla). Lancer l’installation en accédant à l’URL du site et on Suivre l'assistant d’installation"
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "type": "list",
+      "question": "Quels plugins WordPress utiliser pour le SEO, les formulaires de contact et l'optimisation des images ?",
+      "reference_answer": "SEO : Yoast SEO (ou Rank Math). Formulaires de contact : WPForms (ou Contact Form 7). Optimisation des images : Smush / ShortPixel (ou Imagify).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 112,
+          "text": "112 Installation des plugins essentiels Un plugin WordPress est un module additionnel que tu peux installer sur ton site WordPress pour ajouter des fonctionnalités sans avoir besoin de coder. Plugin Fonction Elementor Éditeur visuel (ou Gutenberg si tu préfères natif) WooCommerce (si e-commerce) Gestion de la boutique en ligne Yoast SEO Référencement naturel WPForms Formulaire de contact Smush / ShortPixel Optimisation d’images CookieYes / Complianz Bannière cookies RGPD"
+        },
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 113,
+          "text": "113 Extensions indispensables pour WordPress Voici quelques extensions essentielles : SEO : Yoast SEO, Rank Math Sécurité : Wordfence Security Sauvegarde : UpdraftPlus Performance : W3 Total Cache, WP Super Cache Formulaire de contact : Contact Form 7, WPForms Création de pages : Elementor, Beaver Builder E-commerce : WooCommerce WP Rocket pour accélérer le site Optimisation des images avec Imagify"
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "type": "list",
+      "question": "Comment sécuriser un site WordPress ?",
+      "reference_answer": "Faire des mises à jour régulières (WordPress, thèmes, extensions), utiliser des mots de passe forts, installer un plugin de sécurité (Wordfence) et mettre en place des sauvegardes automatiques (UpdraftPlus).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 116,
+          "text": "Theme wordpress 116 Sécuriser son site WordPress • Mises à jour régulières : WordPress, thèmes, extensions. • Utiliser des mots de passe forts. • Installer un plugin de sécurité (Wordfence). • Sauvegardes automatiques (UpdraftPlus)."
+        }
+      ]
+    },
+    {
+      "id": "Q22",
+      "type": "comparison",
+      "question": "Quels sont les avantages et les inconvénients de PrestaShop ?",
+      "reference_answer": "Avantages : open source et gratuit, très personnalisable, communauté active, multi-boutique et multi-langue, fonctionnalités e-commerce puissantes. Inconvénients : moins simple que Shopify ou WooCommerce pour les débutants, dépendance aux modules payants, maintenance technique requise, et un bon hébergement est crucial pour de bonnes performances.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 123,
+          "text": "Avantages et inconvénients de PrestaShop ? 123 avantages Inconvénients Open source et gratuit Moins simple que Shopify ou WooCommerce pour les débutants Très personnalisable Dépendance aux modules payants Communauté active Maintenance technique requise Multi-boutique et multi-langue Un bon hébergement est crucial pour de bonnes performances. Bonne (si bien hébergé) Fonctionnalités e-commerce puissantes"
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "type": "definition",
+      "question": "Qu'est-ce que le SEO et quel est son objectif ?",
+      "reference_answer": "Le SEO (Search Engine Optimization), ou référencement naturel, est l'ensemble des techniques visant à optimiser un site web pour améliorer son classement sur les moteurs de recherche (Google, Bing). L'objectif est d'augmenter la visibilité et le trafic sans passer par la publicité payante.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 2,
+          "text": "Qu'est-ce que le SEO ? Le SEO (Search Engine Optimization), ou référencement naturel, est l’ensemble des techniques visant à optimiser un site web pour améliorer son classement sur les moteurs de recherche (Google, Bing, etc.). L’objectif est d’augmenter la visibilité et le trafic sans passer par la publicité payante. 2"
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "type": "definition",
+      "question": "Qu'est-ce qu'un backlink ?",
+      "reference_answer": "Un backlink est un lien entrant, c'est-à-dire un lien pointant depuis un site web vers le vôtre. Il relève du SEO off-page (popularité et autorité).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 6,
+          "text": "Les Trois Piliers du SEO 2. SEO Off-Page (Popularité et Autorité) ● Création de backlinks (liens entrants de qualité) ● Partage sur les réseaux sociaux ● Inscription sur des annuaires de qualité ● Collaboration avec d’autres sites via du guest blogging Un backlink est un “lien entrant” c'est-à-dire un lien pointant depuis un site web vers le votre 6"
+        }
+      ]
+    },
+    {
+      "id": "Q25",
+      "type": "list",
+      "question": "Quelles actions relèvent du SEO technique ?",
+      "reference_answer": "Améliorer la vitesse de chargement, avoir un site mobile-friendly (responsive design), utiliser un certificat SSL (HTTPS) et améliorer le maillage interne (liens entre les pages du site).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 7,
+          "text": "Les Trois Piliers du SEO 3. SEO Technique (Performance du site) ● Amélioration de la vitesse de chargement ● Site mobile-friendly (responsive design) ● Utilisation d’un certificat SSL (HTTPS) pour la sécurité ● Amélioration du maillage interne (liens entre les pages du site) 7"
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "type": "list",
+      "question": "Quel outil permet de tester la vitesse de chargement d'un site, et lequel suit les performances et les erreurs techniques ?",
+      "reference_answer": "PageSpeed Insights teste la vitesse de chargement du site ; Google Search Console permet le suivi des performances et des erreurs techniques.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 8,
+          "text": "Les outils essentiels du SEO 🔍 Google Search Console : Suivi des performances et erreurs techniques 📈 Google Analytics : Analyse du trafic et du comportement des utilisateurs 🔑 Ubersuggest / Ahrefs / SEMrush : Recherche de mots-clés et analyse de la concurrence ⚡ PageSpeed Insights : Test de la vitesse de chargement du site 🔗 Moz / Majestic : Analyse des backlinks 8"
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "type": "list",
+      "question": "Quelles sont les grandes catégories d'outils d'analyse de données ?",
+      "reference_answer": "Tableurs (Excel, Google Sheets), statistiques et scripts (R, Python avec pandas/NumPy), BI (Power BI, Tableau, Qlik), Big Data et cloud (Spark, Hadoop, Databricks, AWS, BigQuery) et IA et Machine Learning (scikit-learn, TensorFlow, RapidMiner, SAS).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 11,
+          "text": "catégories d’ outils d’analyse de données 11 Catégorie Exemples d’outils Utilisation principale Tableurs Excel, Google Sheets Analyses simples, tableaux croisés, graphiques Statistiques & scripts R, Python (pandas, NumPy) Analyses avancées, modèles statistiques BI (Business Intelligence) Power BI, Tableau, Qlik Visualisation, tableaux de bord, reporting Big Data & cloud Apache Spark, Hadoop, Databricks, AWS, Google BigQuery Analyse de grands volumes de données IA & Machine Learning scikit-learn, TensorFlow, RapidMiner, SAS Modélisation prédictive, clustering, NLP"
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "type": "comparison",
+      "question": "Que signifie SPSS et quels sont ses avantages et inconvénients ?",
+      "reference_answer": "SPSS signifie Statistical Package for the Social Sciences (éditeur IBM), un logiciel de statistiques et d'analyse de données. Avantages : facile à utiliser sans programmation, large éventail de tests statistiques intégrés, bonne documentation et support, recommandé dans l'enseignement universitaire. Inconvénients : logiciel payant (licence IBM), moins flexible que R ou Python pour des analyses avancées ou le machine learning, moins adapté aux très grands jeux de données.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 15,
+          "text": "Types d’analyse ● SPSS Nom complet : Statistical Package for the Social Sciences Éditeur : IBM Type : Logiciel de statistiques et d’analyse de données Utilisation principale : ○ Traitement de données quantitatives ○ Analyses statistiques descriptives et inférentielles ○ Régression, tests d’hypothèses, analyse factorielle, etc. Tests d’hypothèses : t de Student, ANOVA, Khi², corrélations (Pearson, Spearman) 15"
+        },
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 16,
+          "text": "Avantages et inconvénients spss 16 avantages Inconvénients • Facile à utiliser, même sans compétences en programmation • Large éventail de tests statistiques intégrés • Excellente documentation et support • Recommandé dans l’enseignement universitaire • Logiciel payant (licence IBM) • Moins flexible que R ou Python pour des analyses avancées ou du machine learning • Moins adapté aux très grands jeux de données"
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "type": "procedure",
+      "question": "Quelle est l'architecture de Power BI, de la source de données jusqu'au partage ?",
+      "reference_answer": "Sources de données (fichiers, bases de données, services cloud), puis Power Query (ETL), puis modèle de données (DAX et relations), puis visualisations et rapports (Power BI Desktop), puis publication sur Power BI Service (cloud) et enfin partage, collaboration, sécurité et rafraîchissement.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 20,
+          "text": "Architecture de Power BI 20 Sources de données (fichiers, DB, services Cloud) ↓ Power Query (ETL) ↓ Modèle de données (DAX + relations) ↓ Visualisations & Rapports (Power BI Desktop) ↓ Publication sur Power BI Service (Cloud) ↓ Partage, Collaboration, Sécurité, Rafraîchissement"
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "type": "list",
+      "question": "Quelles opérations de nettoyage et de manipulation peut-on faire dans Power Query ?",
+      "reference_answer": "Supprimer des colonnes, filtrer les lignes, remplacer des valeurs, créer de nouvelles colonnes, et fusionner ou joindre des tables.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 25,
+          "text": "Transformation de données (Power Query) 25 Sources courantes •Fichiers Excel, CSV •SQL Server, MySQL, Oracle •SharePoint, Web, APIs Nettoyage et manipulation •Supprimer des colonnes •Filtrer les lignes •Remplacer des valeurs •Créer de nouvelles colonnes •Fusionner ou joindre des tables"
+        }
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "id": "U1",
+      "question": "Quelle est la syntaxe DAX exacte pour créer la mesure Total Ventes ?"
+    },
+    {
+      "id": "U2",
+      "question": "Quel est le prix annuel d'un abonnement Microsoft 365 ?"
+    },
+    {
+      "id": "U3",
+      "question": "Qui a gagné la Coupe du monde de football en 2022 ?"
+    }
+  ]
+}
