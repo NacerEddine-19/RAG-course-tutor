@@ -9,7 +9,10 @@ __pycache__/
 
 # Generated / downloaded at runtime
 chroma_db/
-eval_results/
+
+# Evaluation reports — committed so the Streamlit Cloud Evaluation page shows data
+# without re-running evaluations. Add new runs locally; they're small JSON/CSV.
+!.eval_results/
 
 # Streamlit theme — committed so Streamlit Cloud applies it
 !.streamlit/config.toml

@@ -1,0 +1,31 @@
+﻿id,type,question,first_rank,hit@1,hit@3,hit@5,hit@10,page_recall@1,page_recall@3,page_recall@5,page_recall@10,rr
+Q01,definition,Quelle est la différence entre l'Internet et le Web ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q02,list,Quels sont les avantages de la virtualisation ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q03,list,Quels sont les trois types de données et un exemple de chacun ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q04,definition,À quoi sert le format JSON ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q05,comparison,Quels sont les trois types de cloud et en quoi diffèrent-ils ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q06,comparison,"Quelle est la différence entre SaaS, PaaS et IaaS ?",,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Q07,definition,Qu'est-ce que le phishing ?,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Q08,list,À quoi sert Kaspersky Security Center ?,1,1.0,1.0,1.0,1.0,0.5,1.0,1.0,1.0,1.0
+Q09,definition,Comment fonctionne le RAID 5 et combien de disques faut-il au minimum ?,1,1.0,1.0,1.0,1.0,0.5,0.5,1.0,1.0,1.0
+Q10,table,Quelle version de Microsoft Office a introduit l'interface « Ruban » et le format .docx ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q11,table,"Quelles formules Excel permettent de calculer une somme, une moyenne et de faire un test conditionnel ?",8,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.125
+Q12,definition,À quoi sert un tableau croisé dynamique dans Excel ?,5,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.2
+Q13,list,Quelles sont les caractéristiques du Web 2.0 ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q14,list,Qu'est-ce que l'Internet des objets (IoT) et quels sont des exemples d'applications ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q15,procedure,Quelles sont les étapes de création d'un projet de site web ?,2,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.5
+Q16,procedure,Quelles sont les trois phases de modélisation de la méthode Merise et de quoi se compose le MCD ?,2,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.5
+Q17,table,"Quelles commandes SQL permettent de créer une table, d'ajouter, de lire, de modifier et de supprimer des données ?",2,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.5
+Q18,comparison,Quelle est la différence entre WordPress.com et WordPress.org ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q19,procedure,Quelles sont les deux façons d'installer WordPress ?,1,1.0,1.0,1.0,1.0,0.5,0.5,1.0,1.0,1.0
+Q20,list,"Quels plugins WordPress utiliser pour le SEO, les formulaires de contact et l'optimisation des images ?",1,1.0,1.0,1.0,1.0,0.5,1.0,1.0,1.0,1.0
+Q21,list,Comment sécuriser un site WordPress ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q22,comparison,Quels sont les avantages et les inconvénients de PrestaShop ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q23,definition,Qu'est-ce que le SEO et quel est son objectif ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q24,definition,Qu'est-ce qu'un backlink ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Q25,list,Quelles actions relèvent du SEO technique ?,2,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.5
+Q26,list,"Quel outil permet de tester la vitesse de chargement d'un site, et lequel suit les performances et les erreurs techniques ?",2,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.5
+Q27,list,Quelles sont les grandes catégories d'outils d'analyse de données ?,2,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.5
+Q28,comparison,Que signifie SPSS et quels sont ses avantages et inconvénients ?,2,0.0,1.0,1.0,1.0,0.0,0.5,0.5,0.5,0.5
+Q29,procedure,"Quelle est l'architecture de Power BI, de la source de données jusqu'au partage ?",5,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.2
+Q30,list,Quelles opérations de nettoyage et de manipulation peut-on faire dans Power Query ?,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0

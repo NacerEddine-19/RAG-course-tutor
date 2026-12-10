@@ -1,0 +1,2873 @@
+{
+  "config": {
+    "course": "culture digitale",
+    "embed_model": "paraphrase-multilingual-MiniLM-L12-v2",
+    "chunk_size": 800,
+    "chunk_overlap": 150,
+    "top_k": 5,
+    "k_max": 10,
+    "llm_model": null,
+    "generate": false,
+    "judge": false,
+    "timestamp": "20261209_205310"
+  },
+  "summary": {
+    "questions": 30,
+    "hit@1": 0.6,
+    "page_recall@1": 0.5333333333333333,
+    "hit@3": 0.8333333333333334,
+    "page_recall@3": 0.7833333333333333,
+    "hit@5": 0.9,
+    "page_recall@5": 0.8833333333333333,
+    "hit@10": 0.9333333333333333,
+    "page_recall@10": 0.9166666666666666,
+    "mrr": 0.7341666666666666
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "type": "definition",
+      "question": "Quelle est la différence entre l'Internet et le Web ?",
+      "reference_answer": "L'Internet est un réseau mondial d'ordinateurs connectés entre eux qui communiquent grâce à des protocoles (comme TCP/IP). Le Web (World Wide Web) est un service sur Internet : un système de consultation de pages reliées par des liens hypertextes, accessibles via des navigateurs web (Chrome, Firefox, Safari).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 12
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 12,
+          "relevant": true,
+          "snippet": "intro ● quelle différence entrel’Internet etleWeb? L’Internet estunréseau mondial d’ordinateurs connectés entre eux quic"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 68,
+          "relevant": false,
+          "snippet": "Web 2.0 ●Apparition de plateformes interactives et collaboratives . ●Développement de technologies comme AJAX permettant"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 67,
+          "relevant": false,
+          "snippet": "Web 1.0 ●Le web était principalement composé de pages statiques en HTML . ●Contenu majoritairement en lecture seule, san"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 66,
+          "relevant": false,
+          "snippet": "Evolution du web L'évolution du web est un processus fascinant qui a traversé plusieurs étapes majeures depuis sa créati"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 63,
+          "relevant": false,
+          "snippet": "web"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 72,
+          "relevant": false,
+          "snippet": "Web 4.0 ●Intégration avancée de l’intelligence artificielle dans les interactions web . ●Connexion en temps réel entre l"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 69,
+          "relevant": false,
+          "snippet": "Web 3.0 ●Utilisation de l’intelligence artificielle et du machine learning pour une expérience plus personnalisée . ●Int"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 10,
+          "relevant": false,
+          "snippet": "intro ● Histoire del’informatique L’explosion duWeb etdel’Internet (1990 -2000 ) 1989 :Tim Berners -Lee invente leWorld"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 73,
+          "relevant": false,
+          "snippet": "quels sont le outils nécessaires pour développer une application web?"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 71,
+          "relevant": false,
+          "snippet": "Web 3.0 Internet des objets IOT : L'Internet des Objets (IoT) désigne un réseau d'objets physiques connectés à Internet,"
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "type": "list",
+      "question": "Quels sont les avantages de la virtualisation ?",
+      "reference_answer": "Économie de coûts (moins de matériel), meilleure utilisation des ressources (un serveur héberge plusieurs services), sécurité grâce à l'isolation des machines virtuelles, souplesse (cloner, sauvegarder, déplacer une VM) et tests sans risque sans impacter le système principal.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 13
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 13,
+          "relevant": true,
+          "snippet": "intro ● Notion devirtualisation La virtualisation est une technologie qui permet d’exécuter plusieurs systèmes d’exploit"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 14,
+          "relevant": false,
+          "snippet": "intro ● Inconvénients potentiels de la virtualisation  Performance réduite par rapport à un système installé en \"dur\" "
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 69,
+          "relevant": false,
+          "snippet": "Web 3.0 ●Utilisation de l’intelligence artificielle et du machine learning pour une expérience plus personnalisée . ●Int"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 16,
+          "relevant": false,
+          "snippet": "Avantages et inconvénients spss 16avantages Inconvénients •Facile à utiliser, même sans compétences en programmation •La"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 3,
+          "relevant": false,
+          "snippet": "Objectifs de la culture générale en informatique ● Cemodule deculture générale eninformatique apour objectif de: fournir"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 4,
+          "relevant": false,
+          "snippet": "Objectifs de la culture générale en informatique Aucours decemodule, nous aborderons notamment : ●L’histoire de l’inform"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 21,
+          "relevant": false,
+          "snippet": "intro tertiaire (Cloud, NAS) : ● LeCloud Computing ,ouinformatique ennuage ,estune technologie quipermet d’accéder àdes "
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 123,
+          "relevant": false,
+          "snippet": "Avantages et inconvénients de PrestaShop ? 123avantages Inconvénients Open source et gratuitMoins simple que Shopify ou "
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 72,
+          "relevant": false,
+          "snippet": "Web 4.0 ●Intégration avancée de l’intelligence artificielle dans les interactions web . ●Connexion en temps réel entre l"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 68,
+          "relevant": false,
+          "snippet": "Web 2.0 ●Apparition de plateformes interactives et collaboratives . ●Développement de technologies comme AJAX permettant"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "type": "list",
+      "question": "Quels sont les trois types de données et un exemple de chacun ?",
+      "reference_answer": "Données structurées (tables de bases de données, tableau Excel), données non structurées (emails, vidéos, images) et données semi-structurées (fichiers XML ou JSON).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 16
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 16,
+          "relevant": true,
+          "snippet": "organisation etlaprotection des informations . Eninformatique, une donnée est toute information quipeut être collectée, "
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 9,
+          "relevant": false,
+          "snippet": "Outils d’analyse de données"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 16,
+          "relevant": true,
+          "snippet": "intro ● Stockage etdonnées Lestockage etles données sont des concepts essentiels eninformatique, particulièrement dans l"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 11,
+          "relevant": false,
+          "snippet": "catégories d’ outils d’analyse de données 11Catégorie Exemples d’outils Utilisation principale Tableurs Excel, Google Sh"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 77,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Phase de Merise : Modèle Logique des Données (MLD) Transformer le MCD en un modèle r"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 15,
+          "relevant": false,
+          "snippet": "Types d’analyse ● SPSS Nom complet : Statistical Package for the Social Sciences Éditeur : IBM Type: Logiciel de statist"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 27,
+          "relevant": false,
+          "snippet": "Modélisation des données et DAX ● Étapes principales :  Importation Chargement des données depuis diverses sources (Exc"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 76,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Phase de Merise : Modèle Conceptuel des Données (MCD ) Composants : Entités : objets"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 75,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Merise: méthode d’étude et de réalisation informatique pour les système d’entreprise"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 12,
+          "relevant": false,
+          "snippet": "Types d’analyse ●Présentation de quelques outils phares ✅Excel / Google Sheets Points forts : accessibilité, familiarité"
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "type": "definition",
+      "question": "À quoi sert le format JSON ?",
+      "reference_answer": "JSON (JavaScript Object Notation) est un format léger pour représenter, stocker et échanger des données structurées. Il sert surtout à transmettre des données entre un serveur et un client (par exemple une application web) et il est très utilisé dans les API REST, les services web et les applications mobiles.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 18
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 18,
+          "relevant": true,
+          "snippet": "intro Exemple fichier json (JavaScript Object Notation) 18{ \"bibliotheque \": [ { \"titre\": \"Le Petit Prince\", \"auteur \": "
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 86,
+          "relevant": false,
+          "snippet": "Javascript ●JavaScript (JS) est un langage de programmation utilisé principalement pour rendre les pages web interactive"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 17,
+          "relevant": false,
+          "snippet": "nées textuelles structuré, largement utilisé pour stocker , échanger et organiser des informations de manière lisible pa"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 87,
+          "relevant": false,
+          "snippet": "Pourquoi Javascript ? ●Interactivité → Ajouter des animations, des boutons interactifs, des menus déroulants, etc . ●Dyn"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 71,
+          "relevant": false,
+          "snippet": "Web 3.0 Internet des objets IOT : L'Internet des Objets (IoT) désigne un réseau d'objets physiques connectés à Internet,"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 70,
+          "relevant": false,
+          "snippet": "Web 3.0 Le Machine Learning (ou apprentissage automatique en fran çais) est une branche de l'intelligence artificielle q"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 16,
+          "relevant": false,
+          "snippet": "organisation etlaprotection des informations . Eninformatique, une donnée est toute information quipeut être collectée, "
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 65,
+          "relevant": false,
+          "snippet": "Langages web 65Type Langages principaux Front -end HTML, CSS, JavaScript Back -end PHP, Python, Java, Ruby, Node.js, C# "
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 92,
+          "relevant": false,
+          "snippet": "Pourquoi PHP? ● Génération de pages dynamiques → PHP permet d'afficher du contenu qui change en fonction des utilisateur"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 80,
+          "relevant": false,
+          "snippet": "Web : HTML ●HTML , ou HyperText Markup Langage , est un langage de balisage utilisé pour structurer et présenter le cont"
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "type": "comparison",
+      "question": "Quels sont les trois types de cloud et en quoi diffèrent-ils ?",
+      "reference_answer": "Cloud public : ressources partagées entre plusieurs utilisateurs (ex. Google Cloud, AWS). Cloud privé : réservé à une seule entreprise ou organisation. Cloud hybride : combinaison du public et du privé.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 21
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 21,
+          "relevant": true,
+          "snippet": "intro tertiaire (Cloud, NAS) : ● LeCloud Computing ,ouinformatique ennuage ,estune technologie quipermet d’accéder àdes "
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 20,
+          "relevant": false,
+          "snippet": "intro ● Stockage etdonnées  Stockage primaire (mémoire vive ouRAM )  Stockage optique etmagnétique :CD/DVD/Blu -ray  "
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 35,
+          "relevant": false,
+          "snippet": "RAID 35● RAID 0:Les données sont divisées enpetits blocs etréparties demanière égale sur tous lesdisques . ● RAID 1:Les "
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 34,
+          "relevant": false,
+          "snippet": "RAID 34● Définition RAID : LeRAID estune technologie quicombine plusieurs disques durs HDD ouSSD pour améliorer la perfo"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 42,
+          "relevant": false,
+          "snippet": "l, OneDrive /Google Drive, outils multiplateformes 2020 –2025+ Intégration de l’IA, automatisation, travail collaboratif"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 36,
+          "relevant": false,
+          "snippet": "RAID 36● RAID 0:Les données sont divisées enpetits blocs etréparties demanière égale sur tous lesdisques .  Les données"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 38,
+          "relevant": false,
+          "snippet": "RAID 38● RAID 5:Les données sont réparties surplusieurs disques (comme RAID 0),mais une parité (information deredondance"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 14,
+          "relevant": false,
+          "snippet": "intro ● Inconvénients potentiels de la virtualisation  Performance réduite par rapport à un système installé en \"dur\" "
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 37,
+          "relevant": false,
+          "snippet": "RAID 37● RAID 1:Les mêmes données sont copiées identiquement surdeux disques .Chaque disque contient une réplique exacte"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 22,
+          "relevant": false,
+          "snippet": "intro ● Les modèles deCloud Computing 22Modèle Signification Ce que vous gérezCe que le fournisseur gèreExemple SaaSSoft"
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "type": "comparison",
+      "question": "Quelle est la différence entre SaaS, PaaS et IaaS ?",
+      "reference_answer": "SaaS (Software as a Service) : le client ne gère rien, le fournisseur gère tout (Gmail, Dropbox, Microsoft 365). PaaS (Platform as a Service) : le client gère ses applications et données, le fournisseur gère l'OS, les serveurs et le réseau (Google App Engine, Heroku). IaaS (Infrastructure as a Service) : le client gère l'OS, les applications et les données, le fournisseur gère le matériel, la virtualisation et le réseau (AWS EC2, Microsoft Azure).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 22
+        }
+      ],
+      "first_rank": null,
+      "rr": 0.0,
+      "hit@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": 0.0,
+      "page_recall@5": 0.0,
+      "hit@10": 0.0,
+      "page_recall@10": 0.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 23,
+          "relevant": false,
+          "snippet": "intro ● Serveur NASc’est quoi?  NAS (Network Attached Storage ):Serveurs destockage connectés auréseau local, utilisés "
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 21,
+          "relevant": false,
+          "snippet": "intro tertiaire (Cloud, NAS) : ● LeCloud Computing ,ouinformatique ennuage ,estune technologie quipermet d’accéder àdes "
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 30,
+          "relevant": false,
+          "snippet": "intro ● Sécurité informatique :  Casd’utilisation d’un antivirus kasperskey security center Kaspersky Security Center ("
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 16,
+          "relevant": false,
+          "snippet": "intro ● Stockage etdonnées Lestockage etles données sont des concepts essentiels eninformatique, particulièrement dans l"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 32,
+          "relevant": false,
+          "snippet": "intro ● Sécurité informatique :kasperskey  Dequoi a-t-onbesoin pourl’administrer ?  Serveur Windows (Windows Server 20"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 76,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Phase de Merise : Modèle Conceptuel des Données (MCD ) Composants : Entités : objets"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 77,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Phase de Merise : Modèle Logique des Données (MLD) Transformer le MCD en un modèle r"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 75,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Merise: méthode d’étude et de réalisation informatique pour les système d’entreprise"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 126,
+          "relevant": false,
+          "snippet": "Mis en place de PrestaShop 126● Configuration delaboutique Etape 2: Paramètres généraux (nom delaboutique, logo, langue"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 20,
+          "relevant": false,
+          "snippet": "intro ● Stockage etdonnées  Stockage primaire (mémoire vive ouRAM )  Stockage optique etmagnétique :CD/DVD/Blu -ray  "
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "type": "definition",
+      "question": "Qu'est-ce que le phishing ?",
+      "reference_answer": "Le phishing (hameçonnage) est une technique de cyberattaque utilisée pour tromper les internautes afin de leur voler des informations personnelles : identifiants (email, banque), mots de passe, numéros de carte bancaire et données confidentielles.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 29
+        }
+      ],
+      "first_rank": null,
+      "rr": 0.0,
+      "hit@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": 0.0,
+      "page_recall@5": 0.0,
+      "hit@10": 0.0,
+      "page_recall@10": 0.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 1,
+          "relevant": false,
+          "snippet": "SEO"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 28,
+          "relevant": false,
+          "snippet": "intro ● Sécurité informatique :  Utiliser des mots depasse forts(Ne jamais réutiliser lemême mot depasse pour plusieurs"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 2,
+          "relevant": false,
+          "snippet": "Qu'est -ce que le SEO ? Le SEO (Search Engine Optimization ),ou référencement naturel ,estl’ensemble des techniques visa"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 27,
+          "relevant": false,
+          "snippet": "intro ● Sécurité duparc informatique (fireware –active directory) 27 •Le VPN établit une connexion sécurisée entre votre"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 63,
+          "relevant": false,
+          "snippet": "web"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 6,
+          "relevant": false,
+          "snippet": "Les Trois Piliers du SEO 2.SEO Off-Page (Popularité etAutorité) ● Création debacklinks (liens entrants dequalité ) ● Par"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 7,
+          "relevant": false,
+          "snippet": "Les Trois Piliers du SEO 3.SEO Technique (Performance dusite) ● Amélioration delavitesse dechargement ● Site mobile -fri"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 8,
+          "relevant": false,
+          "snippet": "intro ● Définition del’informatique : L’informatique est lascience du traitement automatique de l'information .Elle regr"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 12,
+          "relevant": false,
+          "snippet": "intro ● quelle différence entrel’Internet etleWeb? L’Internet estunréseau mondial d’ordinateurs connectés entre eux quic"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 3,
+          "relevant": false,
+          "snippet": "Pourquoi SEO ? ●Augmente lavisibilité enligne ●Génère dutrafic gratuit etqualifié ●Améliore lacrédibilité etl’autorité d"
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "type": "list",
+      "question": "À quoi sert Kaspersky Security Center ?",
+      "reference_answer": "C'est une console centralisée de gestion de la sécurité, développée par Kaspersky Lab, pour administrer, surveiller et protéger les postes, serveurs et terminaux d'un réseau d'entreprise : déploiement centralisé des produits Kaspersky, surveillance de la sécurité du parc, mise à jour des bases antivirus à distance, analyse des incidents et rapports, application de stratégies (ex. blocage des périphériques USB), gestion des correctifs Windows et contrôle d'accès aux applications et au Web.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 30
+        },
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 31
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 0.5,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 31,
+          "relevant": true,
+          "snippet": "intro ● Sécurité informatique :  Àquoi sert Kaspersky Security Center ? ● Déploiement centralisé de produits Kaspersky "
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 30,
+          "relevant": true,
+          "snippet": "intro ● Sécurité informatique :  Casd’utilisation d’un antivirus kasperskey security center Kaspersky Security Center ("
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 32,
+          "relevant": false,
+          "snippet": "intro ● Sécurité informatique :kasperskey  Dequoi a-t-onbesoin pourl’administrer ?  Serveur Windows (Windows Server 20"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 33,
+          "relevant": false,
+          "snippet": "intro ● Sécurité informatique :Bonnes pratiques enentreprise  Gérer lesaccès utilisateurs parniveaux (principe dumoindr"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 29,
+          "relevant": false,
+          "snippet": "intro ● Sécurité informatique :  Mettre àjour ses logiciels (Systèmes d’exploitation (Windows, macOS ,Linux) .Applicati"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 28,
+          "relevant": false,
+          "snippet": "intro ● Sécurité informatique :  Utiliser des mots depasse forts(Ne jamais réutiliser lemême mot depasse pour plusieurs"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 27,
+          "relevant": false,
+          "snippet": "intro ● Sécurité duparc informatique (fireware –active directory) 27 •Le VPN établit une connexion sécurisée entre votre"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 131,
+          "relevant": false,
+          "snippet": "Mis en place de PrestaShop 131● Sécurité etsauvegardes Etape 7: Mises àjour duCMS etdes modules Sauvegarde régulière d"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 21,
+          "relevant": false,
+          "snippet": "intro tertiaire (Cloud, NAS) : ● LeCloud Computing ,ouinformatique ennuage ,estune technologie quipermet d’accéder àdes "
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 22,
+          "relevant": false,
+          "snippet": "intro ● Les modèles deCloud Computing 22Modèle Signification Ce que vous gérezCe que le fournisseur gèreExemple SaaSSoft"
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "type": "definition",
+      "question": "Comment fonctionne le RAID 5 et combien de disques faut-il au minimum ?",
+      "reference_answer": "Les données sont réparties sur plusieurs disques (comme en RAID 0) et une parité (information de redondance) est également stockée. Il faut au moins 3 disques et le niveau de sécurité des données est correct.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 35
+        },
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 38
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 0.5,
+      "hit@3": 1.0,
+      "page_recall@3": 0.5,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 38,
+          "relevant": true,
+          "snippet": "RAID 38● RAID 5:Les données sont réparties surplusieurs disques (comme RAID 0),mais une parité (information deredondance"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 39,
+          "relevant": false,
+          "snippet": "RAID 39● RAID 10:répartit dans une première grappe lesdonnées enRAID 0,etdans une seconde grappe temps enRAID 1.pour aug"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 34,
+          "relevant": false,
+          "snippet": "RAID 34● Définition RAID : LeRAID estune technologie quicombine plusieurs disques durs HDD ouSSD pour améliorer la perfo"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 35,
+          "relevant": true,
+          "snippet": "RAID 35● RAID 0:Les données sont divisées enpetits blocs etréparties demanière égale sur tous lesdisques . ● RAID 1:Les "
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 36,
+          "relevant": false,
+          "snippet": "RAID 36● RAID 0:Les données sont divisées enpetits blocs etréparties demanière égale sur tous lesdisques .  Les données"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 37,
+          "relevant": false,
+          "snippet": "RAID 37● RAID 1:Les mêmes données sont copiées identiquement surdeux disques .Chaque disque contient une réplique exacte"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 19,
+          "relevant": false,
+          "snippet": "Intro : mémoires de stockages 19Type de stockage Exemple Utilisation Primaire RAMStockage temporaire, données en cours d"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 20,
+          "relevant": false,
+          "snippet": "intro ● Stockage etdonnées  Stockage primaire (mémoire vive ouRAM )  Stockage optique etmagnétique :CD/DVD/Blu -ray  "
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 11,
+          "relevant": false,
+          "snippet": "intro ● Les composants d’un ordinateur :cpu-Mémoires (ram,rom,disque dur..)–ecran -claviers … 11Usage principal Besoins "
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 23,
+          "relevant": false,
+          "snippet": "intro ● Serveur NASc’est quoi?  NAS (Network Attached Storage ):Serveurs destockage connectés auréseau local, utilisés "
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "type": "table",
+      "question": "Quelle version de Microsoft Office a introduit l'interface « Ruban » et le format .docx ?",
+      "reference_answer": "Office 2007 (sorti en 2007, pour Windows XP SP2 et plus).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 41
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 41,
+          "relevant": true,
+          "snippet": "Version de microsoft office 41Version Année de sortie Systèmes pris en charge Particularités Office 95 1995 Windows 95 P"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 42,
+          "relevant": false,
+          "snippet": "Evolution de la suite bureautique 42Période Caractéristiques principalesExemples de suites Mode d'utilisation Fonctionna"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 47,
+          "relevant": false,
+          "snippet": "Version word ● La dernière version de Microsoft Word est la version 2502 (Build 18526 .20168 ),publiée le11mars 2025 . ●"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 41,
+          "relevant": true,
+          "snippet": "nt avec mises à jour limitées Office 2021 2021 Windows 10+, macOS Monterey+Dernière version autonome \"perpétuelle\" Offic"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 48,
+          "relevant": false,
+          "snippet": "EXCEL ●Qu’est -ce qu’Excel ? Logiciel de tableur de la suite Microsoft Office. Utilisé pour : organiser , calculer , ana"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 10,
+          "relevant": false,
+          "snippet": "intro ● Histoire del’informatique L’explosion duWeb etdel’Internet (1990 -2000 ) 1989 :Tim Berners -Lee invente leWorld"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 110,
+          "relevant": false,
+          "snippet": "Installation wordpress 110Prise en main de l’interface WordPress Tableau de bord (Dashboard) : Centre de gestion du site"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 108,
+          "relevant": false,
+          "snippet": "Installation wordpress 108"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 40,
+          "relevant": false,
+          "snippet": "Suite bureautique"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 107,
+          "relevant": false,
+          "snippet": "Installation wordpress : info site web 107"
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "type": "table",
+      "question": "Quelles formules Excel permettent de calculer une somme, une moyenne et de faire un test conditionnel ?",
+      "reference_answer": "=SOMME(A1:A10) pour la somme, =MOYENNE(A1:A5) pour la moyenne et =SI(A1>10; \"OK\"; \"Non\") pour la fonction conditionnelle.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 53
+        }
+      ],
+      "first_rank": 8,
+      "rr": 0.125,
+      "hit@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": 0.0,
+      "page_recall@5": 0.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 49,
+          "relevant": false,
+          "snippet": "EXCEL ●Àquoi sert Excel ?  Créer des tableaux de données  Réaliser des calculs automatiques  Générer des graphiques "
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 48,
+          "relevant": false,
+          "snippet": "EXCEL ●Qu’est -ce qu’Excel ? Logiciel de tableur de la suite Microsoft Office. Utilisé pour : organiser , calculer , ana"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 52,
+          "relevant": false,
+          "snippet": "EXCEL ● Saisie et édition  Cliquer sur une cellule et taper une valeur ou une formule.  Appuyer sur Entrée pour valide"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 54,
+          "relevant": false,
+          "snippet": "Outils d’analyse EXCEL 54Outils d’analyse ▶Tri et filtres •Trier de A à Z / Z à A •Appliquer des filtres pour n’afficher"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 15,
+          "relevant": false,
+          "snippet": "Types d’analyse ● SPSS Nom complet : Statistical Package for the Social Sciences Éditeur : IBM Type: Logiciel de statist"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 50,
+          "relevant": false,
+          "snippet": "Objectifs EXCEL ● Gérer lesoptions etlesparamètres duclasseur . ● Appliquer des formats etdes mises enpage dedonnées per"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 9,
+          "relevant": false,
+          "snippet": "Outils d’analyse de données"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 53,
+          "relevant": true,
+          "snippet": "Opération arithmétique EXCEL 53Formule Description =A1+B1 Addition =A1*B1 Multiplication =MOYENNE(A1:A5) Moyenne =SOMME("
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 10,
+          "relevant": false,
+          "snippet": "Pourquoi les outils d’analyse de données Prise de décision basée sur les faits Identification de tendances, anomalies,"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 55,
+          "relevant": false,
+          "snippet": "Objectifs EXCEL 55•Toujours nommer vos feuilles et colonnes de manière claire •Sauvegarder régulièrement ( Ctrl + S ) •U"
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "type": "definition",
+      "question": "À quoi sert un tableau croisé dynamique dans Excel ?",
+      "reference_answer": "Il permet de résumer des données complexes en croisant les lignes, les colonnes et les valeurs.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 54
+        }
+      ],
+      "first_rank": 5,
+      "rr": 0.2,
+      "hit@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 49,
+          "relevant": false,
+          "snippet": "EXCEL ●Àquoi sert Excel ?  Créer des tableaux de données  Réaliser des calculs automatiques  Générer des graphiques "
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 48,
+          "relevant": false,
+          "snippet": "EXCEL ●Qu’est -ce qu’Excel ? Logiciel de tableur de la suite Microsoft Office. Utilisé pour : organiser , calculer , ana"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 28,
+          "relevant": false,
+          "snippet": "Création de visualisations et tableau de bord ● Tableaux oucartes KPI:pour voir des totaux oumoyennes ● Graphiques encol"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 27,
+          "relevant": false,
+          "snippet": "Modélisation des données et DAX ● Étapes principales :  Importation Chargement des données depuis diverses sources (Exc"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 54,
+          "relevant": true,
+          "snippet": "Outils d’analyse EXCEL 54Outils d’analyse ▶Tri et filtres •Trier de A à Z / Z à A •Appliquer des filtres pour n’afficher"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 51,
+          "relevant": false,
+          "snippet": "Interface EXCEL ●Éléments principaux : ● Ruban: barre d’outils (Accueil, Insertion, Formules, etc.) ● Cellules : interse"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 11,
+          "relevant": false,
+          "snippet": "catégories d’ outils d’analyse de données 11Catégorie Exemples d’outils Utilisation principale Tableurs Excel, Google Sh"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 16,
+          "relevant": false,
+          "snippet": "organisation etlaprotection des informations . Eninformatique, une donnée est toute information quipeut être collectée, "
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 77,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Phase de Merise : Modèle Logique des Données (MLD) Transformer le MCD en un modèle r"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 29,
+          "relevant": false,
+          "snippet": "Exemples de visualisations à créer 29 Visuel EXEMPLE Champs utilisés Graphique en colonnes Axe : Mois, Valeur : Total Ve"
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "type": "list",
+      "question": "Quelles sont les caractéristiques du Web 2.0 ?",
+      "reference_answer": "Plateformes interactives et collaboratives, technologies comme AJAX pour des pages dynamiques, expansion des réseaux sociaux, blogs, forums et partage de contenu (YouTube, Facebook, Wikipédia), émergence du commerce en ligne et des applications web, et un utilisateur acteur clé qui crée du contenu et interagit en temps réel.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 68
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 68,
+          "relevant": true,
+          "snippet": "Web 2.0 ●Apparition de plateformes interactives et collaboratives . ●Développement de technologies comme AJAX permettant"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 67,
+          "relevant": false,
+          "snippet": "Web 1.0 ●Le web était principalement composé de pages statiques en HTML . ●Contenu majoritairement en lecture seule, san"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 66,
+          "relevant": false,
+          "snippet": "Evolution du web L'évolution du web est un processus fascinant qui a traversé plusieurs étapes majeures depuis sa créati"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 63,
+          "relevant": false,
+          "snippet": "web"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 72,
+          "relevant": false,
+          "snippet": "Web 4.0 ●Intégration avancée de l’intelligence artificielle dans les interactions web . ●Connexion en temps réel entre l"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 73,
+          "relevant": false,
+          "snippet": "quels sont le outils nécessaires pour développer une application web? 73Frontend (partie visible par l’utilisateur) Back"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 12,
+          "relevant": false,
+          "snippet": "intro ● quelle différence entrel’Internet etleWeb? L’Internet estunréseau mondial d’ordinateurs connectés entre eux quic"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 73,
+          "relevant": false,
+          "snippet": "quels sont le outils nécessaires pour développer une application web?"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 73,
+          "relevant": false,
+          "snippet": "B Serveur web : Apache (classique, très utilisé) Nginx (rapide et léger) Node.js (serveur JavaScript côté backend )"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 69,
+          "relevant": false,
+          "snippet": "Web 3.0 ●Utilisation de l’intelligence artificielle et du machine learning pour une expérience plus personnalisée . ●Int"
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "type": "list",
+      "question": "Qu'est-ce que l'Internet des objets (IoT) et quels sont des exemples d'applications ?",
+      "reference_answer": "Un réseau d'objets physiques connectés à Internet, capables de collecter, échanger et analyser des données sans intervention humaine. Exemples : maison intelligente (ampoules connectées, thermostats, assistants vocaux), santé connectée (montres et bracelets), villes intelligentes (feux intelligents, gestion de l'énergie), Industrie 4.0 et voitures connectées.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 71
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 71,
+          "relevant": true,
+          "snippet": "Web 3.0 Internet des objets IOT : L'Internet des Objets (IoT) désigne un réseau d'objets physiques connectés à Internet,"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 69,
+          "relevant": false,
+          "snippet": "Web 3.0 ●Utilisation de l’intelligence artificielle et du machine learning pour une expérience plus personnalisée . ●Int"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 72,
+          "relevant": false,
+          "snippet": "Web 4.0 ●Intégration avancée de l’intelligence artificielle dans les interactions web . ●Connexion en temps réel entre l"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 73,
+          "relevant": false,
+          "snippet": "quels sont le outils nécessaires pour développer une application web?"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 12,
+          "relevant": false,
+          "snippet": "intro ● quelle différence entrel’Internet etleWeb? L’Internet estunréseau mondial d’ordinateurs connectés entre eux quic"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 68,
+          "relevant": false,
+          "snippet": "Web 2.0 ●Apparition de plateformes interactives et collaboratives . ●Développement de technologies comme AJAX permettant"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 8,
+          "relevant": false,
+          "snippet": "intro ● Définition del’informatique : L’informatique est lascience du traitement automatique de l'information .Elle regr"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 42,
+          "relevant": false,
+          "snippet": "l, OneDrive /Google Drive, outils multiplateformes 2020 –2025+ Intégration de l’IA, automatisation, travail collaboratif"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 4,
+          "relevant": false,
+          "snippet": "Objectifs de la culture générale en informatique Aucours decemodule, nous aborderons notamment : ●L’histoire de l’inform"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 70,
+          "relevant": false,
+          "snippet": "Web 3.0 Le Machine Learning (ou apprentissage automatique en fran çais) est une branche de l'intelligence artificielle q"
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "type": "procedure",
+      "question": "Quelles sont les étapes de création d'un projet de site web ?",
+      "reference_answer": "Définition du besoin, étude de faisabilité, conception, planification, développement (implémentation), tests et validation, déploiement, puis maintenance et évolution.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 74
+        }
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "hit@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 73,
+          "relevant": false,
+          "snippet": "quels sont le outils nécessaires pour développer une application web?"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 74,
+          "relevant": true,
+          "snippet": "intro ●Etapes decréation d’un projet desite web 74Période objectifs livrable Définition du besoinComprendre et formalise"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 68,
+          "relevant": false,
+          "snippet": "Web 2.0 ●Apparition de plateformes interactives et collaboratives . ●Développement de technologies comme AJAX permettant"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 73,
+          "relevant": false,
+          "snippet": "quels sont le outils nécessaires pour développer une application web? 73Frontend (partie visible par l’utilisateur) Back"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 66,
+          "relevant": false,
+          "snippet": "Evolution du web L'évolution du web est un processus fascinant qui a traversé plusieurs étapes majeures depuis sa créati"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 110,
+          "relevant": false,
+          "snippet": "Installation wordpress 110Prise en main de l’interface WordPress Tableau de bord (Dashboard) : Centre de gestion du site"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 63,
+          "relevant": false,
+          "snippet": "web"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 67,
+          "relevant": false,
+          "snippet": "Web 1.0 ●Le web était principalement composé de pages statiques en HTML . ●Contenu majoritairement en lecture seule, san"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 118,
+          "relevant": false,
+          "snippet": "Theme wordpress 118Autres détails WooCommerce : Créer une boutique en ligne. Multilingue : Utiliser WPML ou Polylang . T"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 101,
+          "relevant": false,
+          "snippet": "Installation wordpress chez un hebergeur 101Option B : Installation sur un hébergeur web 1.2 Installation en ligne Achet"
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "type": "procedure",
+      "question": "Quelles sont les trois phases de modélisation de la méthode Merise et de quoi se compose le MCD ?",
+      "reference_answer": "MCD (Modèle Conceptuel des Données), MLD (Modèle Logique des Données) puis MPD (Modèle Physique des Données), avant l'implémentation dans un SGBD. Le MCD se compose d'entités, d'associations, d'attributs et de cardinalités.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 75
+        },
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 76
+        }
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "hit@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 77,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Phase de Merise : Modèle Logique des Données (MLD) Transformer le MCD en un modèle r"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 76,
+          "relevant": true,
+          "snippet": "Modélisation de la base de données ●Phase de Merise : Modèle Conceptuel des Données (MCD ) Composants : Entités : objets"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 75,
+          "relevant": true,
+          "snippet": "Modélisation de la base de données ●Merise: méthode d’étude et de réalisation informatique pour les système d’entreprise"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 1,
+          "relevant": false,
+          "snippet": "Module M12 : CULTURE GENERALE Master –S2 MASTER DATA SCIENCE ET SÉCURITÉ DES SYSTÈMES D’INFORMATION (MD3SI) FP BENI MELA"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 74,
+          "relevant": false,
+          "snippet": "tion Organiser les ressources, les tâches et le calendrier.Planning de développement (Gantt, PERT), répartition des tâch"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 127,
+          "relevant": false,
+          "snippet": "Mis en place de PrestaShop 127● Gestion des produits Etape 3: Ajouter unproduit simple Gérer lesdéclinaisons (taille, "
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 15,
+          "relevant": false,
+          "snippet": "Types d’analyse ● SPSS Nom complet : Statistical Package for the Social Sciences Éditeur : IBM Type: Logiciel de statist"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 16,
+          "relevant": false,
+          "snippet": "intro ● Stockage etdonnées Lestockage etles données sont des concepts essentiels eninformatique, particulièrement dans l"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 9,
+          "relevant": false,
+          "snippet": "intro ● Histoire del’informatique L’époque des machines mécaniques (19esiècle )  L'informatique théorique (début 20esi"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 64,
+          "relevant": false,
+          "snippet": "intro ●L'évolution duweb est marquée par des avancées technologiques majeures, passant d'un outil deconsultation simple "
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "type": "table",
+      "question": "Quelles commandes SQL permettent de créer une table, d'ajouter, de lire, de modifier et de supprimer des données ?",
+      "reference_answer": "CREATE TABLE pour créer des tables, INSERT INTO pour ajouter, SELECT pour lire, UPDATE pour modifier et DELETE pour supprimer ; ALTER TABLE et DROP TABLE servent à gérer la structure.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 78
+        }
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "hit@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 79,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Jointure en SQL 79"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 78,
+          "relevant": true,
+          "snippet": "Modélisation de la base de données ●SQL : (Langage de requête structuré) (structured query language )st un langage infor"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 27,
+          "relevant": false,
+          "snippet": "Modélisation des données et DAX ● Étapes principales :  Importation Chargement des données depuis diverses sources (Exc"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 48,
+          "relevant": false,
+          "snippet": "EXCEL ●Qu’est -ce qu’Excel ? Logiciel de tableur de la suite Microsoft Office. Utilisé pour : organiser , calculer , ana"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 49,
+          "relevant": false,
+          "snippet": "EXCEL ●Àquoi sert Excel ?  Créer des tableaux de données  Réaliser des calculs automatiques  Générer des graphiques "
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 25,
+          "relevant": false,
+          "snippet": "Transformation de données (Power Query ) 25 Sources courantes •Fichiers Excel, CSV •SQL Server, MySQL, Oracle •SharePoin"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 105,
+          "relevant": false,
+          "snippet": "Création de la base de données 105"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 16,
+          "relevant": false,
+          "snippet": "organisation etlaprotection des informations . Eninformatique, une donnée est toute information quipeut être collectée, "
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 75,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Merise: méthode d’étude et de réalisation informatique pour les système d’entreprise"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 77,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Phase de Merise : Modèle Logique des Données (MLD) Transformer le MCD en un modèle r"
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "type": "comparison",
+      "question": "Quelle est la différence entre WordPress.com et WordPress.org ?",
+      "reference_answer": "WordPress.com est hébergé par WordPress : plus simple mais moins flexible. WordPress.org est auto-hébergé : plus de liberté et de personnalisation.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 97
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 97,
+          "relevant": true,
+          "snippet": "Choix de version de wordpress ●Deux versions : WordPress.com : Hébergé par WordPress, plus simple mais moins flexible . "
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 98,
+          "relevant": false,
+          "snippet": "Pourquoi utiliser wordpress ? ✅Gratuit et open -source ✅Facile à utiliser , même pour les débutants ✅Personnalisable ave"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 110,
+          "relevant": false,
+          "snippet": "Installation wordpress 110Prise en main de l’interface WordPress Tableau de bord (Dashboard) : Centre de gestion du site"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 101,
+          "relevant": false,
+          "snippet": "Installation wordpress chez un hebergeur 101Option B : Installation sur un hébergeur web 1.2 Installation en ligne Achet"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 113,
+          "relevant": false,
+          "snippet": "113Extensions indispensables pour WordPress Voici quelques extensions essentielles : SEO : Yoast SEO , Rank Math Sécurit"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 116,
+          "relevant": false,
+          "snippet": "Theme wordpress 116Sécuriser son site WordPress •Mises à jour régulières : WordPress, thèmes, extensions. •Utiliser des "
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 112,
+          "relevant": false,
+          "snippet": "112Installation des plugins essentiels Un plugin WordPress est un module additionnel que tu peux installer sur ton site "
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 118,
+          "relevant": false,
+          "snippet": "Theme wordpress 118Autres détails WooCommerce : Créer une boutique en ligne. Multilingue : Utiliser WPML ou Polylang . T"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 68,
+          "relevant": false,
+          "snippet": "Web 2.0 ●Apparition de plateformes interactives et collaboratives . ●Développement de technologies comme AJAX permettant"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 99,
+          "relevant": false,
+          "snippet": "Matériels nécessaires 99Élément Recommandation Nom de domaine ex : monproduitbio.com Hébergement webo2switch, PlanetHost"
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "type": "procedure",
+      "question": "Quelles sont les deux façons d'installer WordPress ?",
+      "reference_answer": "Option A, installation locale (XAMPP, MAMP ou LAMP) pour tester ou développer : télécharger WordPress, extraire les fichiers dans htdocs, créer une base de données via phpMyAdmin, puis accéder à localhost/nom_du_dossier et suivre l'assistant. Option B, installation chez un hébergeur : acheter un nom de domaine et un hébergement, créer une base MySQL via cPanel, envoyer les fichiers par FTP (FileZilla), puis lancer l'installation via l'URL du site.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 100
+        },
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 101
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 0.5,
+      "hit@3": 1.0,
+      "page_recall@3": 0.5,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 101,
+          "relevant": true,
+          "snippet": "Installation wordpress chez un hebergeur 101Option B : Installation sur un hébergeur web 1.2 Installation en ligne Achet"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 97,
+          "relevant": false,
+          "snippet": "Choix de version de wordpress ●Deux versions : WordPress.com : Hébergé par WordPress, plus simple mais moins flexible . "
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 110,
+          "relevant": false,
+          "snippet": "Installation wordpress 110Prise en main de l’interface WordPress Tableau de bord (Dashboard) : Centre de gestion du site"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 98,
+          "relevant": false,
+          "snippet": "Pourquoi utiliser wordpress ? ✅Gratuit et open -source ✅Facile à utiliser , même pour les débutants ✅Personnalisable ave"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 100,
+          "relevant": true,
+          "snippet": "Installation wordpress 100Option A : Installation locale (pour tester ou développer) •Outils requis : XAMPP , MAMP , ou "
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 116,
+          "relevant": false,
+          "snippet": "Theme wordpress 116Sécuriser son site WordPress •Mises à jour régulières : WordPress, thèmes, extensions. •Utiliser des "
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 113,
+          "relevant": false,
+          "snippet": "113Extensions indispensables pour WordPress Voici quelques extensions essentielles : SEO : Yoast SEO , Rank Math Sécurit"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 108,
+          "relevant": false,
+          "snippet": "Installation wordpress 108"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 109,
+          "relevant": false,
+          "snippet": "Installation wordpress 109"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 118,
+          "relevant": false,
+          "snippet": "Theme wordpress 118Autres détails WooCommerce : Créer une boutique en ligne. Multilingue : Utiliser WPML ou Polylang . T"
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "type": "list",
+      "question": "Quels plugins WordPress utiliser pour le SEO, les formulaires de contact et l'optimisation des images ?",
+      "reference_answer": "SEO : Yoast SEO (ou Rank Math). Formulaires de contact : WPForms (ou Contact Form 7). Optimisation des images : Smush / ShortPixel (ou Imagify).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 112
+        },
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 113
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 0.5,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 112,
+          "relevant": true,
+          "snippet": "112Installation des plugins essentiels Un plugin WordPress est un module additionnel que tu peux installer sur ton site "
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 113,
+          "relevant": true,
+          "snippet": "113Extensions indispensables pour WordPress Voici quelques extensions essentielles : SEO : Yoast SEO , Rank Math Sécurit"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 98,
+          "relevant": false,
+          "snippet": "Pourquoi utiliser wordpress ? ✅Gratuit et open -source ✅Facile à utiliser , même pour les débutants ✅Personnalisable ave"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 5,
+          "relevant": false,
+          "snippet": "Les Trois Piliers du SEO 1.SEO On-Page (Optimisation ducontenu ) ●Utilisation des mots -clés pertinents ●Optimisation de"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 117,
+          "relevant": false,
+          "snippet": "Theme wordpress 117Optimiser les performances du site •Hébergement rapide . •Utiliser un système de cache (W3 Total Cach"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 110,
+          "relevant": false,
+          "snippet": "Installation wordpress 110Prise en main de l’interface WordPress Tableau de bord (Dashboard) : Centre de gestion du site"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 97,
+          "relevant": false,
+          "snippet": "Choix de version de wordpress ●Deux versions : WordPress.com : Hébergé par WordPress, plus simple mais moins flexible . "
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 116,
+          "relevant": false,
+          "snippet": "Theme wordpress 116Sécuriser son site WordPress •Mises à jour régulières : WordPress, thèmes, extensions. •Utiliser des "
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 118,
+          "relevant": false,
+          "snippet": "Theme wordpress 118Autres détails WooCommerce : Créer une boutique en ligne. Multilingue : Utiliser WPML ou Polylang . T"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 7,
+          "relevant": false,
+          "snippet": "Les Trois Piliers du SEO 3.SEO Technique (Performance dusite) ● Amélioration delavitesse dechargement ● Site mobile -fri"
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "type": "list",
+      "question": "Comment sécuriser un site WordPress ?",
+      "reference_answer": "Faire des mises à jour régulières (WordPress, thèmes, extensions), utiliser des mots de passe forts, installer un plugin de sécurité (Wordfence) et mettre en place des sauvegardes automatiques (UpdraftPlus).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 116
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 116,
+          "relevant": true,
+          "snippet": "Theme wordpress 116Sécuriser son site WordPress •Mises à jour régulières : WordPress, thèmes, extensions. •Utiliser des "
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 98,
+          "relevant": false,
+          "snippet": "Pourquoi utiliser wordpress ? ✅Gratuit et open -source ✅Facile à utiliser , même pour les débutants ✅Personnalisable ave"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 113,
+          "relevant": false,
+          "snippet": "113Extensions indispensables pour WordPress Voici quelques extensions essentielles : SEO : Yoast SEO , Rank Math Sécurit"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 97,
+          "relevant": false,
+          "snippet": "Choix de version de wordpress ●Deux versions : WordPress.com : Hébergé par WordPress, plus simple mais moins flexible . "
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 117,
+          "relevant": false,
+          "snippet": "Theme wordpress 117Optimiser les performances du site •Hébergement rapide . •Utiliser un système de cache (W3 Total Cach"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 101,
+          "relevant": false,
+          "snippet": "Installation wordpress chez un hebergeur 101Option B : Installation sur un hébergeur web 1.2 Installation en ligne Achet"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 110,
+          "relevant": false,
+          "snippet": "Installation wordpress 110Prise en main de l’interface WordPress Tableau de bord (Dashboard) : Centre de gestion du site"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 118,
+          "relevant": false,
+          "snippet": "Theme wordpress 118Autres détails WooCommerce : Créer une boutique en ligne. Multilingue : Utiliser WPML ou Polylang . T"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 99,
+          "relevant": false,
+          "snippet": "Matériels nécessaires 99Élément Recommandation Nom de domaine ex : monproduitbio.com Hébergement webo2switch, PlanetHost"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 94,
+          "relevant": false,
+          "snippet": "Cms wordpress"
+        }
+      ]
+    },
+    {
+      "id": "Q22",
+      "type": "comparison",
+      "question": "Quels sont les avantages et les inconvénients de PrestaShop ?",
+      "reference_answer": "Avantages : open source et gratuit, très personnalisable, communauté active, multi-boutique et multi-langue, fonctionnalités e-commerce puissantes. Inconvénients : moins simple que Shopify ou WooCommerce pour les débutants, dépendance aux modules payants, maintenance technique requise, et un bon hébergement est crucial pour de bonnes performances.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_PARTIE_1_ET_2.pdf",
+          "page": 123
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 123,
+          "relevant": true,
+          "snippet": "Avantages et inconvénients de PrestaShop ? 123avantages Inconvénients Open source et gratuitMoins simple que Shopify ou "
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 122,
+          "relevant": false,
+          "snippet": "Qu'est -ce que le PrestaShop ? ● PrestaShop estunsystème degestion decontenu (CMS) spécialisé dans la création deboutiqu"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 121,
+          "relevant": false,
+          "snippet": "Prestashop"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 130,
+          "relevant": false,
+          "snippet": "Mis en place de PrestaShop 130● SEO etmarketing Etape 6: Paramètres SEO de base (meta title ,URL simplifiées, sitemap )"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 127,
+          "relevant": false,
+          "snippet": "Mis en place de PrestaShop 127● Gestion des produits Etape 3: Ajouter unproduit simple Gérer lesdéclinaisons (taille, "
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 132,
+          "relevant": false,
+          "snippet": "Mis en place de PrestaShop 132● Statistiques etgestion Etape 8: Suivi des commandes Gestion des clients Rapports deve"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 3,
+          "relevant": false,
+          "snippet": "Pourquoi SEO ? ●Augmente lavisibilité enligne ●Génère dutrafic gratuit etqualifié ●Améliore lacrédibilité etl’autorité d"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 16,
+          "relevant": false,
+          "snippet": "Avantages et inconvénients spss 16avantages Inconvénients •Facile à utiliser, même sans compétences en programmation •La"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 124,
+          "relevant": false,
+          "snippet": "124Fonction / CMS PrestaShopWooCommerce (WordPress)ShopifyMagento / Adobe Commerce Type Open sourceExtension WordPressSa"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 129,
+          "relevant": false,
+          "snippet": "Mis en place de PrestaShop 129● Modules etextensions Etape 5: Installer etgérer lesmodules Modules indispensables :SEO"
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "type": "definition",
+      "question": "Qu'est-ce que le SEO et quel est son objectif ?",
+      "reference_answer": "Le SEO (Search Engine Optimization), ou référencement naturel, est l'ensemble des techniques visant à optimiser un site web pour améliorer son classement sur les moteurs de recherche (Google, Bing). L'objectif est d'augmenter la visibilité et le trafic sans passer par la publicité payante.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 2
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 2,
+          "relevant": true,
+          "snippet": "Qu'est -ce que le SEO ? Le SEO (Search Engine Optimization ),ou référencement naturel ,estl’ensemble des techniques visa"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 1,
+          "relevant": false,
+          "snippet": "SEO"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 3,
+          "relevant": false,
+          "snippet": "Pourquoi SEO ? ●Augmente lavisibilité enligne ●Génère dutrafic gratuit etqualifié ●Améliore lacrédibilité etl’autorité d"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 5,
+          "relevant": false,
+          "snippet": "Les Trois Piliers du SEO 1.SEO On-Page (Optimisation ducontenu ) ●Utilisation des mots -clés pertinents ●Optimisation de"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 7,
+          "relevant": false,
+          "snippet": "Les Trois Piliers du SEO 3.SEO Technique (Performance dusite) ● Amélioration delavitesse dechargement ● Site mobile -fri"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 6,
+          "relevant": false,
+          "snippet": "Les Trois Piliers du SEO 2.SEO Off-Page (Popularité etAutorité) ● Création debacklinks (liens entrants dequalité ) ● Par"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 130,
+          "relevant": false,
+          "snippet": "Mis en place de PrestaShop 130● SEO etmarketing Etape 6: Paramètres SEO de base (meta title ,URL simplifiées, sitemap )"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 4,
+          "relevant": false,
+          "snippet": "Les Trois Piliers du SEO 1.SEO On-Page (Optimisation ducontenu ) 2.SEO Off-Page (Popularité etAutorité ) 3.SEO Technique"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 8,
+          "relevant": false,
+          "snippet": "Les outils essentiels du SEO 🔍Google Search Console : Suivi des performances et erreurs techniques 📈Google Analytics : A"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 115,
+          "relevant": false,
+          "snippet": "Theme wordpress 115Optimiser son site WordPress pour le SEO •Optimisation avec Yoast SEO : •Configurer le titre SEO, la "
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "type": "definition",
+      "question": "Qu'est-ce qu'un backlink ?",
+      "reference_answer": "Un backlink est un lien entrant, c'est-à-dire un lien pointant depuis un site web vers le vôtre. Il relève du SEO off-page (popularité et autorité).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 6
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 6,
+          "relevant": true,
+          "snippet": "Les Trois Piliers du SEO 2.SEO Off-Page (Popularité etAutorité) ● Création debacklinks (liens entrants dequalité ) ● Par"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 63,
+          "relevant": false,
+          "snippet": "web"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 73,
+          "relevant": false,
+          "snippet": "quels sont le outils nécessaires pour développer une application web? 73Frontend (partie visible par l’utilisateur) Back"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 81,
+          "relevant": false,
+          "snippet": "Web :HTML ●Structure d’une page Html 81"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 73,
+          "relevant": false,
+          "snippet": "B Serveur web : Apache (classique, très utilisé) Nginx (rapide et léger) Node.js (serveur JavaScript côté backend )"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 12,
+          "relevant": false,
+          "snippet": "intro ● quelle différence entrel’Internet etleWeb? L’Internet estunréseau mondial d’ordinateurs connectés entre eux quic"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 67,
+          "relevant": false,
+          "snippet": "Web 1.0 ●Le web était principalement composé de pages statiques en HTML . ●Contenu majoritairement en lecture seule, san"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 80,
+          "relevant": false,
+          "snippet": "Web : HTML ●HTML , ou HyperText Markup Langage , est un langage de balisage utilisé pour structurer et présenter le cont"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 83,
+          "relevant": false,
+          "snippet": "Web : CSS ●CSS (Cascading Style Sheets , ou Feuilles de Style en Cascade en fran çais) est un langage utilisé pour styli"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 65,
+          "relevant": false,
+          "snippet": "Langages web 65Type Langages principaux Front -end HTML, CSS, JavaScript Back -end PHP, Python, Java, Ruby, Node.js, C# "
+        }
+      ]
+    },
+    {
+      "id": "Q25",
+      "type": "list",
+      "question": "Quelles actions relèvent du SEO technique ?",
+      "reference_answer": "Améliorer la vitesse de chargement, avoir un site mobile-friendly (responsive design), utiliser un certificat SSL (HTTPS) et améliorer le maillage interne (liens entre les pages du site).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 7
+        }
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "hit@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 2,
+          "relevant": false,
+          "snippet": "Qu'est -ce que le SEO ? Le SEO (Search Engine Optimization ),ou référencement naturel ,estl’ensemble des techniques visa"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 7,
+          "relevant": true,
+          "snippet": "Les Trois Piliers du SEO 3.SEO Technique (Performance dusite) ● Amélioration delavitesse dechargement ● Site mobile -fri"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 5,
+          "relevant": false,
+          "snippet": "Les Trois Piliers du SEO 1.SEO On-Page (Optimisation ducontenu ) ●Utilisation des mots -clés pertinents ●Optimisation de"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 1,
+          "relevant": false,
+          "snippet": "SEO"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 3,
+          "relevant": false,
+          "snippet": "Pourquoi SEO ? ●Augmente lavisibilité enligne ●Génère dutrafic gratuit etqualifié ●Améliore lacrédibilité etl’autorité d"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 4,
+          "relevant": false,
+          "snippet": "Les Trois Piliers du SEO 1.SEO On-Page (Optimisation ducontenu ) 2.SEO Off-Page (Popularité etAutorité ) 3.SEO Technique"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 130,
+          "relevant": false,
+          "snippet": "Mis en place de PrestaShop 130● SEO etmarketing Etape 6: Paramètres SEO de base (meta title ,URL simplifiées, sitemap )"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 6,
+          "relevant": false,
+          "snippet": "Les Trois Piliers du SEO 2.SEO Off-Page (Popularité etAutorité) ● Création debacklinks (liens entrants dequalité ) ● Par"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 8,
+          "relevant": false,
+          "snippet": "Les outils essentiels du SEO 🔍Google Search Console : Suivi des performances et erreurs techniques 📈Google Analytics : A"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 115,
+          "relevant": false,
+          "snippet": "Theme wordpress 115Optimiser son site WordPress pour le SEO •Optimisation avec Yoast SEO : •Configurer le titre SEO, la "
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "type": "list",
+      "question": "Quel outil permet de tester la vitesse de chargement d'un site, et lequel suit les performances et les erreurs techniques ?",
+      "reference_answer": "PageSpeed Insights teste la vitesse de chargement du site ; Google Search Console permet le suivi des performances et des erreurs techniques.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 8
+        }
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "hit@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 74,
+          "relevant": false,
+          "snippet": "intro ●Etapes decréation d’un projet desite web 74Période objectifs livrable Définition du besoinComprendre et formalise"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 8,
+          "relevant": true,
+          "snippet": "Les outils essentiels du SEO 🔍Google Search Console : Suivi des performances et erreurs techniques 📈Google Analytics : A"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 74,
+          "relevant": false,
+          "snippet": "tion Organiser les ressources, les tâches et le calendrier.Planning de développement (Gantt, PERT), répartition des tâch"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 10,
+          "relevant": false,
+          "snippet": "Pourquoi les outils d’analyse de données Prise de décision basée sur les faits Identification de tendances, anomalies,"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 19,
+          "relevant": false,
+          "snippet": "Exemple d’utilisation de PBI Une entreprise peut utiliser Power BI pour : ● Suivre ses ventes en temps réel ● Analyser l"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 7,
+          "relevant": false,
+          "snippet": "Les Trois Piliers du SEO 3.SEO Technique (Performance dusite) ● Amélioration delavitesse dechargement ● Site mobile -fri"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 117,
+          "relevant": false,
+          "snippet": "Theme wordpress 117Optimiser les performances du site •Hébergement rapide . •Utiliser un système de cache (W3 Total Cach"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 14,
+          "relevant": false,
+          "snippet": "Types d’analyse ●Présentation de quelques outils phares ✅Apache Spark Traitement distribué pour les gros volumes de donn"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 75,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Merise: méthode d’étude et de réalisation informatique pour les système d’entreprise"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 72,
+          "relevant": false,
+          "snippet": "Web 4.0 ●Intégration avancée de l’intelligence artificielle dans les interactions web . ●Connexion en temps réel entre l"
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "type": "list",
+      "question": "Quelles sont les grandes catégories d'outils d'analyse de données ?",
+      "reference_answer": "Tableurs (Excel, Google Sheets), statistiques et scripts (R, Python avec pandas/NumPy), BI (Power BI, Tableau, Qlik), Big Data et cloud (Spark, Hadoop, Databricks, AWS, BigQuery) et IA et Machine Learning (scikit-learn, TensorFlow, RapidMiner, SAS).",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 11
+        }
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "hit@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 9,
+          "relevant": false,
+          "snippet": "Outils d’analyse de données"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 11,
+          "relevant": true,
+          "snippet": "catégories d’ outils d’analyse de données 11Catégorie Exemples d’outils Utilisation principale Tableurs Excel, Google Sh"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 12,
+          "relevant": false,
+          "snippet": "Types d’analyse ●Présentation de quelques outils phares ✅Excel / Google Sheets Points forts : accessibilité, familiarité"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 13,
+          "relevant": false,
+          "snippet": "Types d’analyse ●Présentation de quelques outils phares ✅R Spécialement con çu pour les statistiques Très utilisé en rec"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 16,
+          "relevant": false,
+          "snippet": "organisation etlaprotection des informations . Eninformatique, une donnée est toute information quipeut être collectée, "
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 16,
+          "relevant": false,
+          "snippet": "intro ● Stockage etdonnées Lestockage etles données sont des concepts essentiels eninformatique, particulièrement dans l"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 75,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Merise: méthode d’étude et de réalisation informatique pour les système d’entreprise"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 54,
+          "relevant": false,
+          "snippet": "Outils d’analyse EXCEL 54Outils d’analyse ▶Tri et filtres •Trier de A à Z / Z à A •Appliquer des filtres pour n’afficher"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 14,
+          "relevant": false,
+          "snippet": "Types d’analyse ●Présentation de quelques outils phares ✅Apache Spark Traitement distribué pour les gros volumes de donn"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 15,
+          "relevant": false,
+          "snippet": "Types d’analyse ● SPSS Nom complet : Statistical Package for the Social Sciences Éditeur : IBM Type: Logiciel de statist"
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "type": "comparison",
+      "question": "Que signifie SPSS et quels sont ses avantages et inconvénients ?",
+      "reference_answer": "SPSS signifie Statistical Package for the Social Sciences (éditeur IBM), un logiciel de statistiques et d'analyse de données. Avantages : facile à utiliser sans programmation, large éventail de tests statistiques intégrés, bonne documentation et support, recommandé dans l'enseignement universitaire. Inconvénients : logiciel payant (licence IBM), moins flexible que R ou Python pour des analyses avancées ou le machine learning, moins adapté aux très grands jeux de données.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 15
+        },
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 16
+        }
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "hit@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": 1.0,
+      "page_recall@3": 0.5,
+      "hit@5": 1.0,
+      "page_recall@5": 0.5,
+      "hit@10": 1.0,
+      "page_recall@10": 0.5,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 16,
+          "relevant": false,
+          "snippet": "intro ● Stockage etdonnées Lestockage etles données sont des concepts essentiels eninformatique, particulièrement dans l"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 15,
+          "relevant": true,
+          "snippet": "Types d’analyse ● SPSS Nom complet : Statistical Package for the Social Sciences Éditeur : IBM Type: Logiciel de statist"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 33,
+          "relevant": false,
+          "snippet": "intro ● Sécurité informatique :Bonnes pratiques enentreprise  Gérer lesaccès utilisateurs parniveaux (principe dumoindr"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 30,
+          "relevant": false,
+          "snippet": "intro ● Sécurité informatique :  Casd’utilisation d’un antivirus kasperskey security center Kaspersky Security Center ("
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 22,
+          "relevant": false,
+          "snippet": "intro ● Les modèles deCloud Computing 22Modèle Signification Ce que vous gérezCe que le fournisseur gèreExemple SaaSSoft"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 74,
+          "relevant": false,
+          "snippet": "tion Organiser les ressources, les tâches et le calendrier.Planning de développement (Gantt, PERT), répartition des tâch"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 21,
+          "relevant": false,
+          "snippet": "intro tertiaire (Cloud, NAS) : ● LeCloud Computing ,ouinformatique ennuage ,estune technologie quipermet d’accéder àdes "
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 4,
+          "relevant": false,
+          "snippet": "Objectifs de la culture générale en informatique Aucours decemodule, nous aborderons notamment : ●L’histoire de l’inform"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 7,
+          "relevant": false,
+          "snippet": "intro ●l’informatique occupe une place centrale dans presque tous lesdomaines dela société :communication ,télétravail ,"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 9,
+          "relevant": false,
+          "snippet": "Outils d’analyse de données"
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "type": "procedure",
+      "question": "Quelle est l'architecture de Power BI, de la source de données jusqu'au partage ?",
+      "reference_answer": "Sources de données (fichiers, bases de données, services cloud), puis Power Query (ETL), puis modèle de données (DAX et relations), puis visualisations et rapports (Power BI Desktop), puis publication sur Power BI Service (cloud) et enfin partage, collaboration, sécurité et rafraîchissement.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 20
+        }
+      ],
+      "first_rank": 5,
+      "rr": 0.2,
+      "hit@1": 0.0,
+      "page_recall@1": 0.0,
+      "hit@3": 0.0,
+      "page_recall@3": 0.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 18,
+          "relevant": false,
+          "snippet": "Qu’est -ce que Power BI ? ● Power BIestune solution d’analyse dedonnées développée par Microsoft .Elle permet aux utilis"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 22,
+          "relevant": false,
+          "snippet": "interface de Power BI 22"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 21,
+          "relevant": false,
+          "snippet": "Architecture de Power BI 21 3vues principales : •Données (aperçu des tables) •Modèle (relations entre les tables ) •Rapp"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 23,
+          "relevant": false,
+          "snippet": "Interface de Power BI Desktop 23"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 20,
+          "relevant": true,
+          "snippet": "Architecture de Power BI 20Sources dedonnées (fichiers, DB, services Cloud ) ↓ Power Query (ETL) ↓ Modèle dedonnées (DAX"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 26,
+          "relevant": false,
+          "snippet": "Modélisation des données et DAX ● Lamodélisation des données etlelangage DAX (Data Analysis Expressions) sont deux éléme"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 19,
+          "relevant": false,
+          "snippet": "Exemple d’utilisation de PBI Une entreprise peut utiliser Power BI pour : ● Suivre ses ventes en temps réel ● Analyser l"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 17,
+          "relevant": false,
+          "snippet": "Power BI –Analyse et Visualisation de Données"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 4,
+          "relevant": false,
+          "snippet": "Objectifs de la culture générale en informatique Aucours decemodule, nous aborderons notamment : ●L’histoire de l’inform"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 75,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Merise: méthode d’étude et de réalisation informatique pour les système d’entreprise"
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "type": "list",
+      "question": "Quelles opérations de nettoyage et de manipulation peut-on faire dans Power Query ?",
+      "reference_answer": "Supprimer des colonnes, filtrer les lignes, remplacer des valeurs, créer de nouvelles colonnes, et fusionner ou joindre des tables.",
+      "gold": [
+        {
+          "source": "courS_FP_MASTER_partie_3.pdf",
+          "page": 25
+        }
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "hit@1": 1.0,
+      "page_recall@1": 1.0,
+      "hit@3": 1.0,
+      "page_recall@3": 1.0,
+      "hit@5": 1.0,
+      "page_recall@5": 1.0,
+      "hit@10": 1.0,
+      "page_recall@10": 1.0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 25,
+          "relevant": true,
+          "snippet": "Transformation de données (Power Query ) 25 Sources courantes •Fichiers Excel, CSV •SQL Server, MySQL, Oracle •SharePoin"
+        },
+        {
+          "rank": 2,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 18,
+          "relevant": false,
+          "snippet": "Qu’est -ce que Power BI ? ● Power BIestune solution d’analyse dedonnées développée par Microsoft .Elle permet aux utilis"
+        },
+        {
+          "rank": 3,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 26,
+          "relevant": false,
+          "snippet": "Modélisation des données et DAX ● Lamodélisation des données etlelangage DAX (Data Analysis Expressions) sont deux éléme"
+        },
+        {
+          "rank": 4,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 75,
+          "relevant": false,
+          "snippet": "Modélisation de la base de données ●Merise: méthode d’étude et de réalisation informatique pour les système d’entreprise"
+        },
+        {
+          "rank": 5,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 19,
+          "relevant": false,
+          "snippet": "Exemple d’utilisation de PBI Une entreprise peut utiliser Power BI pour : ● Suivre ses ventes en temps réel ● Analyser l"
+        },
+        {
+          "rank": 6,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 8,
+          "relevant": false,
+          "snippet": "intro ● Définition del’informatique : L’informatique est lascience du traitement automatique de l'information .Elle regr"
+        },
+        {
+          "rank": 7,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 16,
+          "relevant": false,
+          "snippet": "intro ● Stockage etdonnées Lestockage etles données sont des concepts essentiels eninformatique, particulièrement dans l"
+        },
+        {
+          "rank": 8,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 33,
+          "relevant": false,
+          "snippet": "intro ● Sécurité informatique :Bonnes pratiques enentreprise  Gérer lesaccès utilisateurs parniveaux (principe dumoindr"
+        },
+        {
+          "rank": 9,
+          "source": "courS FP MASTER partie 3.pdf",
+          "page": 21,
+          "relevant": false,
+          "snippet": "Architecture de Power BI 21 3vues principales : •Données (aperçu des tables) •Modèle (relations entre les tables ) •Rapp"
+        },
+        {
+          "rank": 10,
+          "source": "courS FP MASTER PARTIE 1 ET 2.pdf",
+          "page": 57,
+          "relevant": false,
+          "snippet": "POWERPOINT ● Créer etgérer des présentations . ● Insérer etmettre enforme dutexte, des formes etdes images . ● Insérer d"
+        }
+      ]
+    }
+  ],
+  "out_of_scope": []
+}

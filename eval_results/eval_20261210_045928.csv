@@ -1,0 +1,267 @@
+﻿id,type,question,first_rank,retrieval_time,hit@1,hit@3,hit@5,hit@10,page_recall@1,page_recall@3,page_recall@5,page_recall@10,rr,has_citation,cites_gold_page,cited_pages,answer,generation_time,judge_time,correctness,grounded,reason
+Q01,definition,Quelle est la différence entre l'Internet et le Web ?,1,7.294,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,[12],"La différence entre l'**Internet** et le **Web** réside dans leur nature et leur fonction :  
+
+1. **Internet** :  
+   - C'est un **réseau mondial d'ordinateurs connectés**, qui utilise des protocoles comme TCP/IP pour permettre la communication [file.pdf p.12].  
+   - Il s'agit de l'**infrastructure technique** sous-jacente, composée de câbles, de serveurs et de règles de communication.  
+
+2. **Web (World Wide Web)** :  
+   - C'est un **service ou application** qui fonctionne sur Internet.  
+   - Il consiste en un **système de documents (pages) liés par des hyperliens**, accessibles via des navigateurs (Chrome, Firefox, etc.) [file.pdf p.12].  
+   - Il repose sur Internet pour stocker et transmettre les données (ex. : un site web est hébergé sur un serveur via Internet).  
+
+**Exemple simple** :  
+- L'**Internet** est comme une route (la structure technique).  
+- Le **Web** est comme une voiture qui circule sur cette route (les pages web et leurs liens).  
+
+En résumé, l'Internet est le **réseau**, et le Web est un **service utilisant ce réseau** [file.pdf p.12].",127.633,469.358,2,False,"The candidate adds details about infrastructure components (cables, servers) and an analogy not present in the context."
+Q02,list,Quels sont les avantages de la virtualisation ?,1,0.044,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,[13],"Les avantages de la virtualisation, selon le contexte fourni, sont les suivants :  
+
+1. **Économie de coûts** : Moins de matériel à acheter, car plusieurs systèmes peuvent fonctionner sur une seule machine physique [courS FP MASTER PARTIE 1 ET 2.pdf p.13].  
+2. **Meilleure utilisation des ressources** : Un seul serveur peut héberger plusieurs services, optimisant l'utilisation des ressources [p.13].  
+3. **Sécurité** : Isolation des systèmes (si une machine virtuelle est infectée, les autres restent protégées) [p.13].  
+4. **Souplesse** : Possibilité de cloner, sauvegarder ou déplacer facilement une machine virtuelle [p.13].  
+5. **Tests sans risque** : Tester des logiciels dans une VM sans affecter le système principal [p.13].  
+
+Ces points soulignent les bénéfices de la virtualisation en termes de coût, sécurité et flexibilité.",137.204,140.816,2,True,"Le candidat reproduit exactement les points de la référence, avec des citations validées par le contexte."
+Q03,list,Quels sont les trois types de données et un exemple de chacun ?,1,0.031,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,[16],"Les trois types de données mentionnés dans le contexte sont :  
+
+1. **Données structurées** : Organisées dans des formats prédéfinis, comme des tables de bases de données (exemple : un tableau Excel) [courS FP MASTER PARTIE 1 ET 2.pdf p.16].  
+2. **Données non structurées** : Sans organisation fixe, comme des emails, des vidéos ou des images [courS FP MASTER PARTIE 1 ET 2.pdf p.16].  
+3. **Données semi-structurées** : Partiellement organisées mais pas complètement, comme des fichiers XML ou JSON [courS FP MASTER PARTIE 1 ET 2.pdf p.16].  
+
+Ces catégories reflètent la manière dont les données sont stockées et traitées en informatique.",103.681,123.762,2,True,"Le candidat reproduit exactement les trois types de données et leurs exemples mentionnés dans la référence, avec des références contextuelles valides."
+Q04,definition,À quoi sert le format JSON ?,1,0.029,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,[18],"Le format JSON (JavaScript Object Notation) sert principalement à **transmettre des données entre un serveur et un client** (par exemple, une application web). Il permet de représenter, stocker et échanger des données structurées de manière lisible à la fois pour les humains et les machines [courS FP MASTER PARTIE 1 ET 2.pdf p.18].  
+
+### Exemple d'utilisation :
+- **API REST** : Les services web utilisent JSON pour envoyer/recevoir des données (par exemple, un utilisateur connecté via une application mobile).  
+- **Applications web** : Il facilite le transfert de données entre le navigateur et le serveur sans recharger la page (via AJAX).  
+
+JSON est idéal pour des scénarios comme le **stockage de bibliothèques de livres** (comme dans l'exemple donné) ou le **transfert d'informations entre systèmes hétérogènes** (ex. : un logiciel Java et un service Python) [courS FP MASTER PARTIE 1 ET 2.pdf p.18].",148.976,160.475,2,True,"Le candidat reprend correctement les points clés du référentiel (transmission de données, API REST, etc.) et les exemples du contexte (bibliothèque, systèmes hétérogènes)."
+Q05,comparison,Quels sont les trois types de cloud et en quoi diffèrent-ils ?,1,0.03,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,[21],"Les trois types de cloud computing sont :  
+1. **Cloud public** : Les ressources sont partagées entre plusieurs utilisateurs (ex : Google Cloud, AWS). Il s'agit d'une solution décentralisée où les services sont hébergés par des fournisseurs tiers [courS FP MASTER PARTIE 1 ET 2.pdf p.21].  
+2. **Cloud privé** : Les ressources sont réservées à une seule entreprise ou organisation (ex : un serveur dédié). Cela offre un contrôle accru sur les données et la sécurité [courS FP MASTER PARTIE 1 ET 2.pdf p.21].  
+3. **Cloud hybride** : Combinaison des deux précédents, avec des ressources publiques et privées intégrées. Cela permet une flexibilité optimale, par exemple pour gérer des données sensibles en interne et des applications en externe [courS FP MASTER PARTIE 1 ET 2.pdf p.21].  
+
+**Différences principales** :  
+- Le cloud public est accessible à tous, tandis que le privé est exclusif.  
+- Le hybride allie les avantages des deux, en adaptant les ressources selon les besoins.",149.537,139.328,2,True,"Le candidat reproduit exactement les trois types de cloud et leurs différences décrits dans la référence, avec des exemples et explications tirés des contextes."
+Q06,comparison,"Quelle est la différence entre SaaS, PaaS et IaaS ?",,0.028,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,False,[21],"La contexte fourni ne mentionne pas explicitement les différences entre **SaaS** (Software as a Service), **PaaS** (Platform as a Service) et **IaaS** (Infrastructure as a Service). Ces termes font partie des modèles de **Cloud Computing**, mais les descriptions données ne détaillent pas ces trois catégories spécifiques. 
+
+Par exemple, le contexte explique que le **Cloud Computing** permet d'accéder à des ressources via Internet, mais il ne classe pas les services en SaaS, PaaS ou IaaS [courS FP MASTER PARTIE 1 ET 2.pdf p.21]. Pour une réponse précise, il faudrait des informations supplémentaires sur ces modèles.",108.163,146.368,0,True,"Le candidat indique que le contexte ne contient pas d'informations sur SaaS, PaaS et IaaS, mais ces différences sont explicitement décrites dans la référence."
+Q07,definition,Qu'est-ce que le phishing ?,,0.028,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,[],"Le contexte fourni ne contient pas d'information sur le phishing. Les documents mentionnent des mesures de sécurité comme les mots de passe forts, l'authentification à deux facteurs (2FA), le chiffrement des données, et l'utilisation de protocoles comme HTTPS ou VPN, mais aucun détail sur le phishing (fraude par e-mail ou site web imitateur pour voler des données).",93.897,231.83,0,True,"Le candidat affirme que le contexte ne contient pas d'information sur le phishing, ce qui est correct, mais il ne répond pas à la question en ne fournissant pas la définition du phishing comme le fait la référence."
+Q08,list,À quoi sert Kaspersky Security Center ?,1,0.029,1.0,1.0,1.0,1.0,0.5,1.0,1.0,1.0,1.0,True,True,"[30, 31]","Kaspersky Security Center (KSC) est une **console centralisée de gestion de la sécurité informatique** développée par Kaspersky Lab. Son rôle principal est de **déployer, surveiller et protéger** les postes de travail, serveurs et terminaux (ordinateurs, mobiles, etc.) d’un réseau d’entreprise. Plus précisément, il permet :  
+- **Le déploiement centralisé** de produits Kaspersky (antivirus, endpoint security, etc.) [file.pdf p.31].  
+- **La surveillance** de l’état de sécurité de l’ensemble des dispositifs.  
+- **La mise à jour à distance** des bases antivirus et des logiciels.  
+- **L’analyse des incidents**, des vulnérabilités et la génération de rapports.  
+- **L’application de stratégies de sécurité** (ex. : blocage des périphériques USB).  
+- **La gestion des mises à jour Windows** et des correctifs.  
+- **Le contrôle d’accès** aux applications et au Web.  
+
+Ces fonctionnalités en font un outil clé pour la **cybersécurité des réseaux d’entreprise** [file.pdf p.30].",167.52,174.116,2,True,"Le candidat reprend exactement les points clés du référentiel, avec des détails supplémentaires présents dans le contexte (ex. 'endpoint security', 'stratégies de sécurité')."
+Q09,definition,Comment fonctionne le RAID 5 et combien de disques faut-il au minimum ?,1,0.049,1.0,1.0,1.0,1.0,0.5,0.5,1.0,1.0,1.0,True,True,[38],"Le **RAID 5** fonctionne en répartissant les données sur plusieurs disques (comme le RAID 0), mais il ajoute une **parité** (données de redondance) pour protéger contre la perte d’un disque. Cette parité permet de reconstruire les données en cas de panne [file.pdf p.38].  
+
+**Nombre minimum de disques** : Au moins **3 disques** [file.pdf p.38].  
+Exemple : Avec 3 disques, les données sont divisées et stockées sur les 2 premiers, tandis que le troisième stocke la parité. Si un disque tombe en panne, les données peuvent être récupérées à partir des autres disques et de l’information de parité.",107.098,160.36,2,True,"Le candidat reproduit exactement les points clés du référentiel (RAID 5 avec parité, au moins 3 disques) et les justifie avec les passages contextuels."
+Q10,table,Quelle version de Microsoft Office a introduit l'interface « Ruban » et le format .docx ?,1,0.045,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,[41],"La version de Microsoft Office qui a introduit l'interface « Ruban » (Ribbon) et le format **.docx** est **Office 2007**.  
+
+- **Interface « Ruban »** : Mentionnée explicitement dans le contexte comme une nouveauté d'Office 2007 [courS FP MASTER PARTIE 1 ET 2.pdf p.41].  
+- **Format .docx** : Introduit avec Office 2007, remplaçant le format .doc antérieur [courS FP MASTER PARTIE 1 ET 2.pdf p.41].  
+
+Ces deux fonctionnalités sont des marques distinctives d'Office 2007.",126.679,145.099,2,True,"Le candidat confirme exactement la référence en citant Office 2007 comme version introduisant le ruban et le format .docx, avec des sources contextuelles valides."
+Q11,table,"Quelles formules Excel permettent de calculer une somme, une moyenne et de faire un test conditionnel ?",8,0.05,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.125,True,False,[54],"La documentation fournie ne mentionne pas explicitement les formules spécifiques d'Excel pour calculer une somme, une moyenne ou réaliser un test conditionnel. Elle décrit plutôt les fonctionnalités générales d'Excel (comme les tableaux, les graphiques, les tableaux croisés dynamiques) et les outils d'analyse [file.pdf p.54]. Pour ces formules, il faudrait consulter une référence détaillée sur Excel (par exemple, les fonctions `SOMME`, `MOYENNE` et `SI` pour les calculs et tests conditionnels).",116.136,230.053,,,"unparseable judge reply: {""correctness"": 1, ""grounded"": true, ""reason"": ""Le candidat reconnaît que le con"
+Q12,definition,À quoi sert un tableau croisé dynamique dans Excel ?,5,0.065,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.2,True,True,"[49, 54]","Un **tableau croisé dynamique** dans Excel sert à **résumer des données complexes** et à **croiser dynamiquement des lignes, colonnes et valeurs** pour analyser des informations de manière structurée [courS FP MASTER PARTIE 1 ET 2.pdf p.54].  
+
+### Exemple concret :  
+Si vous avez un tableau de ventes avec des colonnes comme *Client*, *Produit* et *Chiffre d'affaires*, un tableau croisé dynamique vous permettrait de :  
+1. Afficher le total des ventes par client (lignes = Client, valeurs = Chiffre d'affaires).  
+2. Ajouter une dimension supplémentaire, comme le produit, pour voir les ventes par client et produit (croisement de lignes et colonnes).  
+
+Cela facilite l'analyse rapide et la visualisation de tendances [courS FP MASTER PARTIE 1 ET 2.pdf p.49].",110.905,128.763,2,True,"Le candidat reprend exactement les points clés de la référence (résumer des données complexes, croiser lignes/colonnes/valeurs) et les illustre avec un exemple cohérent avec le contexte."
+Q13,list,Quelles sont les caractéristiques du Web 2.0 ?,1,0.048,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,"[67, 68]","Les caractéristiques du **Web 2.0** sont les suivantes, selon le contexte fourni :  
+
+1. **Plateformes interactives et collaboratives** : Apparition de réseaux sociaux (Facebook), de blogs, de forums et de sites de partage de contenu (YouTube, Wikipédia) [file.pdf p.68].  
+2. **Technologies dynamiques** : Développement de technologies comme **AJAX** pour des pages web interactives et en temps réel [file.pdf p.68].  
+3. **Rôle actif de l’utilisateur** : Les utilisateurs deviennent des créateurs de contenu (ex. publications sur les réseaux sociaux) et participent à l’interaction en temps réel [file.pdf p.68].  
+4. **Émergence du commerce en ligne** : Développement des e-commerce et des applications web [file.pdf p.68].  
+
+Ces caractéristiques contrastent avec le **Web 1.0**, qui était principalement statique et en lecture seule [file.pdf p.67].",132.73,146.686,2,True,Le candidat recopie exactement les points clés du référentiel et les soutient avec les passages contextuels.
+Q14,list,Qu'est-ce que l'Internet des objets (IoT) et quels sont des exemples d'applications ?,1,0.075,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,[71],"L'**Internet des objets (IoT)** désigne un réseau d'objets physiques connectés à Internet, capables de collecter, échanger et analyser des données sans intervention humaine [courS FP MASTER PARTIE 1 ET 2.pdf p.71].  
+
+### Exemples d'applications de l'IoT :  
+1. **Maison intelligente (Smart Home)** : Ampoules connectées, thermostats, assistants vocaux (Alexa, Google Home).  
+2. **Santé connectée** : Montres et bracelets fitness (suivi du rythme cardiaque, sommeil).  
+3. **Villes intelligentes (Smart Cities)** : Feux de circulation intelligents, gestion de l’énergie.  
+4. **Industrie 4.0** : Machines connectées pour optimiser la production.  
+5. **Voitures connectées** : Véhicules autonomes, maintenance prédictive.  
+
+Ces exemples illustrent comment l'IoT intègre des appareils physiques dans des réseaux numériques pour améliorer l'efficacité et l'automatisation [courS FP MASTER PARTIE 1 ET 2.pdf p.71].",149.362,153.141,2,True,"Le candidat reproduit exactement la définition et les exemples de la référence, tous appuyés par le contexte."
+Q15,procedure,Quelles sont les étapes de création d'un projet de site web ?,2,0.06,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.5,True,True,"[73, 74]","Les étapes de création d’un projet de site web, selon le contexte, sont les suivantes :  
+
+1. **Définition du besoin** :  
+   Comprendre et formaliser les attentes du client ou utilisateur final. Cela inclut la rédaction d’un **cahier des charges** et des **spécifications fonctionnelles générales** [courS FP MASTER PARTIE 1 ET 2.pdf p.74].  
+
+2. **Étude de faisabilité** :  
+   Vérifier la réalisabilité du projet sous différents angles (technique, humain, financier, temporel). Ce phase produit un **rapport de faisabilité** et une estimation des coûts et délais [courS FP MASTER PARTIE 1 ET 2.pdf p.74].  
+
+3. **Conception** :  
+   Définir l’architecture du système et ses spécifications détaillées. Cela implique des **diagrammes UML**, des **modèles de données**, et la sélection des technologies (frontend/backend) [courS FP MASTER PARTIE 1 ET 2.pdf p.74].  
+
+4. **Planification** :  
+   Organiser les ressources, les tâches et le calendrier. Cela inclut l’utilisation de méthodes comme **Gantt** ou **PERT**, la répartition des tâches (WBS), et la gestion des risques [courS FP MASTER PARTIE 1 ET 2.pdf p.74].  
+
+Ces étapes sont essentielles pour structurer le projet et garantir son succès. Par exemple, la phase de conception pourrait inclure la choix d’un framework comme **React.js** pour le frontend ou **Django** pour le backend [courS FP MASTER PARTIE 1 ET 2.pdf p.73].",171.122,146.15,1,True,"Le candidat mentionne correctement les étapes de définition du besoin, étude de faisabilité, conception et planification, mais omit les étapes de développement, tests, déploiement, maintenance et évolution mentionnées dans la référence."
+Q16,procedure,Quelles sont les trois phases de modélisation de la méthode Merise et de quoi se compose le MCD ?,2,0.071,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.5,True,True,"[75, 76, 77]","Les trois phases de modélisation de la méthode Merise sont :  
+1. **Modèle Conceptuel des Données (MCD)** : Représente les entités, associations et attributs du système sans détail technique.  
+2. **Modèle Logique des Données (MLD)** : Transforme le MCD en un modèle relationnel, en définissant des clés primaires/étrangères et en respectant les formes normales [file.pdf p.77].  
+3. **Modèle Physique des Données (MPD)** : Adapte le MLD aux spécificités du SGBD (ex. SQL) [file.pdf p.75].  
+
+Le **MCD** se compose de :  
+- **Entités** (objets/concepts, ex. *Client*, *Commande*) [file.pdf p.76].  
+- **Associations** (relations entre entités, ex. *Passe*, *Contient*).  
+- **Attributs** (propriétés des entités, ex. *nom*, *date*).  
+- **Cardinalités** (règles de liaison, ex. *1:n*, *0:n*).  
+
+Ces éléments définissent la structure générale des données avant de passer à la modélisation technique.",173.993,148.263,2,True,"Le candidat reproduit exactement les trois phases et les composants du MCD mentionnés dans la référence, avec des exemples et références aux pages du contexte."
+Q17,table,"Quelles commandes SQL permettent de créer une table, d'ajouter, de lire, de modifier et de supprimer des données ?",2,0.069,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.5,True,True,[78],"Les commandes SQL mentionnées dans le contexte pour réaliser ces actions sont les suivantes :  
+
+1. **Créer une table** : `CREATE TABLE` [file.pdf p.78]  
+2. **Ajouter des données** : `INSERT INTO` [file.pdf p.78]  
+3. **Lire des données** : `SELECT` [file.pdf p.78]  
+4. **Modifier des données** : `UPDATE` [file.pdf p.78]  
+5. **Supprimer des données** : `DELETE` [file.pdf p.78]  
+
+Ces commandes sont expliquées comme des actions associées à des commandes SQL dans le document. Par exemple, `SELECT` est utilisé pour lire des données, et `ALTER TABLE` ou `DROP TABLE` (non explicitement listés ici) gèrent la structure des tables.",105.636,176.72,1,True,"Le candidat mentionne correctement les commandes principales mais omit ALTER TABLE et DROP TABLE dans la liste principale, bien que les mentionne dans la note."
+Q18,comparison,Quelle est la différence entre WordPress.com et WordPress.org ?,1,0.045,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,"[97, 101]","La différence principale entre **WordPress.com** et **WordPress.org** réside dans leur mode d'hébergement et leur flexibilité :  
+
+1. **WordPress.com** :  
+   - Hébergé par la société WordPress, il est plus simple à utiliser.  
+   - Moins flexible : les fonctionnalités sont limitées par l'hébergeur (ex : restrictions sur les plugins ou le code personnalisé).  
+   - Idéal pour les débutants ou pour des sites simples [file.pdf p.97].  
+
+2. **WordPress.org** :  
+   - Auto-hébergé : vous devez acheter un nom de domaine et un hébergement web (ex : OVH, Hostinger), puis installer WordPress manuellement via FTP [file.pdf p.101].  
+   - Plus de liberté : vous pouvez personnaliser le site à souhait (thèmes, plugins, code) et choisir votre propre hébergeur.  
+
+En résumé, **WordPress.com** est une solution clé en main, tandis que **WordPress.org** offre une plus grande flexibilité mais nécessite une gestion plus technique.",110.904,155.793,2,True,Le candidat reprend fidèlement les points clés de la référence et s'appuie sur les passages contextuels pour détailler les différences entre les deux versions de WordPress.
+Q19,procedure,Quelles sont les deux façons d'installer WordPress ?,1,0.05,1.0,1.0,1.0,1.0,0.5,0.5,1.0,1.0,1.0,True,True,"[100, 101]","Les deux façons d'installer WordPress mentionnées dans le contexte sont :  
+1. **Option A : Installation locale** (pour tester ou développer) : Utilise des outils comme XAMPP, MAMP ou LAMP. Les étapes incluent le téléchargement de WordPress, l'extraction des fichiers, la création d'une base de données via phpMyAdmin, et l'accès au site via localhost [courS FP MASTER PARTIE 1 ET 2.pdf p.100].  
+2. **Option B : Installation sur un hébergeur web** : Implique l'achat d'un nom de domaine et d'un hébergement compatible WordPress (ex: OVH, Hostinger), la création d'une base de données MySQL via cPanel, l'envoi des fichiers via FTP (FileZilla), et la mise en route via l'URL du site [courS FP MASTER PARTIE 1 ET 2.pdf p.101].",110.643,143.58,2,True,"Le candidat reprend exactement les deux options de l'référence avec les étapes détaillées, et toutes les informations sont soutenues par les passages contextuels."
+Q20,list,"Quels plugins WordPress utiliser pour le SEO, les formulaires de contact et l'optimisation des images ?",1,0.079,1.0,1.0,1.0,1.0,0.5,1.0,1.0,1.0,1.0,True,True,"[112, 113]","Pour répondre à votre question, voici les plugins WordPress recommandés selon les catégories :
+
+1. **SEO** :  
+   - **Yoast SEO** (mentionné sur [courS FP MASTER PARTIE 1 ET 2.pdf p.112](#p112) et [p.113](#p113)).  
+   - **Rank Math** (également listé sur [p.113](#p113) comme alternative).  
+
+2. **Formulaire de contact** :  
+   - **WPForms** (cité sur [p.112](#p112) comme plugin essentiel).  
+   - **Contact Form 7** (mentionné sur [p.113](#p113) comme extension).  
+
+3. **Optimisation des images** :  
+   - **Smush / ShortPixel** (indiqué sur [p.112](#p112) pour l'optimisation d'images).  
+   - **Imagify** (listé sur [p.113](#p113) comme outil d'optimisation).  
+
+Ces plugins sont choisis pour leur efficacité dans leurs domaines respectifs, conformément aux recommandations du cours.",162.314,132.791,2,True,"Le candidat reproduit exactement les recommandations de la référence, avec des références contextuelles valides."
+Q21,list,Comment sécuriser un site WordPress ?,1,0.037,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,"[113, 116, 117]","Pour sécuriser un site WordPress, plusieurs mesures clés sont recommandées selon le contexte :
+
+1. **Mises à jour régulières** : Assurez-vous de toujours mettre à jour WordPress, les thèmes et les extensions pour corriger les vulnérabilités [courS FP MASTER PARTIE 1 ET 2.pdf p.116].  
+   *Exemple* : Une mise à jour de WordPress peut bloquer des failles de sécurité découvertes par les hackers.
+
+2. **Mots de passe forts** : Utilisez des mots de passe complexes et un gestionnaire de mots de passe pour éviter les piratages [courS FP MASTER PARTIE 1 ET 2.pdf p.116].  
+   *Exemple* : Un mot de passe comme `T3chN0w!2023` est plus sécurisé qu’un mot simple comme `password`.
+
+3. **Plugin de sécurité** : Installez un plugin comme **Wordfence Security** pour détecter et bloquer les attaques [courS FP MASTER PARTIE 1 ET 2.pdf p.113].  
+   *Exemple* : Wordfence peut identifier des tentatives de login malveillantes et bloquer automatiquement les IP suspectes.
+
+4. **Sauvegardes automatiques** : Utilisez un plugin comme **UpdraftPlus** pour sauvegarder régulièrement votre site [courS FP MASTER PARTIE 1 ET 2.pdf p.116].  
+   *Exemple* : En cas de piratage, vous pourrez restaurer votre site à partir d’une sauvegarde récente.
+
+5. **Hébergement et performances** : Choisissez un hébergement rapide et activez un système de cache (comme **W3 Total Cache**) pour réduire les risques liés à des configurations obsolètes [courS FP MASTER PARTIE 1 ET 2.pdf p.117].  
+
+Ces étapes combinées renforcent la sécurité du site contre les attaques courantes.",185.816,285.907,1,True,The candidate includes an extra point about hosting and performance not mentioned in the reference answer.
+Q22,comparison,Quels sont les avantages et les inconvénients de PrestaShop ?,1,0.048,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,"[123, 127, 130]","Les avantages et inconvénients de PrestaShop, selon le contexte fourni :
+
+**Avantages** :  
+1. **Open source et gratuit** : Le logiciel est gratuit et permet une personnalisation élevée [file.pdf p.123].  
+2. **Personnalisable** : Il offre des fonctionnalités puissantes pour créer et gérer une boutique en ligne [file.pdf p.123].  
+3. **Communauté active** : Une communauté importante soutient les utilisateurs et partage des ressources [file.pdf p.123].  
+4. **Fonctionnalités e-commerce robustes** : Gestion des produits, stocks, promotions, et intégration SEO [file.pdf p.127, p.130].  
+
+**Inconvénients** :  
+1. **Complexité pour les débutants** : Moins intuitif que Shopify ou WooCommerce [file.pdf p.123].  
+2. **Dépendance aux modules payants** : Certaines fonctionnalités nécessitent des modules coûteux [file.pdf p.123].  
+3. **Maintenance technique requise** : Nécessite des compétences pour la configuration et la mise à jour [file.pdf p.123].  
+4. **Hébergement critique** : Une mauvaise configuration d’hébergement peut affecter les performances [file.pdf p.123].  
+
+Le contexte ne mentionne pas de points sur la sécurité ou l’évolutivité.",138.313,145.291,2,True,Le candidat reproduit exactement les points clés de la référence et les appuie avec les passages contextuels mentionnés.
+Q23,definition,Qu'est-ce que le SEO et quel est son objectif ?,1,0.04,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,"[2, 3]","Le SEO (Search Engine Optimization), ou référencement naturel, est l’ensemble des techniques visant à optimiser un site web pour améliorer son classement sur les moteurs de recherche (comme Google ou Bing) [courS FP MASTER partie 3.pdf p.2].  
+
+**Objectif principal** : Augmenter la **visibilité** et le **trafic** du site sans recourir à la publicité payante (comme le SEA, ou Search Engine Advertising). Cela permet de générer du trafic gratuit et qualifié, tout en renforçant la crédibilité et l’autorité du site [courS FP MASTER partie 3.pdf p.3].  
+
+En résumé, le SEO vise à rendre un site plus accessible et pertinent aux moteurs de recherche, afin d’attirer des visiteurs pertinents sans frais.",116.477,130.764,2,True,"Le candidat reprend fidèlement la définition et l'objectif du SEO du référentiel, avec des précisions supplémentaires soutenues par le contexte (ex. mention de SEA, crédibilité, trafic qualifié)."
+Q24,definition,Qu'est-ce qu'un backlink ?,1,0.034,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,[6],"Un **backlink** (ou lien entrant) est un lien hypertexte qui pointe depuis un site web vers un autre site. Il s'agit d'une référence externe vers votre site, souvent utilisée dans le cadre du SEO (Search Engine Optimization) pour améliorer le classement dans les moteurs de recherche [courS FP MASTER partie 3.pdf p.6]. 
+
+**Exemple** : Si un blog mentionne votre site dans un article et inclut un lien vers votre page, ce lien est un backlink pour votre site. 
+
+Les backlinks de qualité (provenant de sites autoritatifs et pertinents) renforcent la crédibilité de votre site aux yeux des moteurs de recherche.",107.096,144.911,2,True,"Le candidat explique correctement la définition du backlink, son rôle dans le SEO et cite des exemples du contexte."
+Q25,list,Quelles actions relèvent du SEO technique ?,2,0.053,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.5,True,True,[7],"Les actions relèvent du **SEO technique** (Performance du site) selon le contexte :  
+1. **Amélioration de la vitesse de chargement** : Optimiser les images, réduire le code HTML, ou utiliser des outils de compression [file.pdf p.7].  
+2. **Site mobile-friendly (responsive design)** : Assurer une compatibilité avec les appareils mobiles pour améliorer l'expérience utilisateur.  
+3. **Utilisation d’un certificat SSL (HTTPS)** : Sécuriser le site pour renforcer la confiance des utilisateurs et la compatibilité avec les moteurs de recherche.  
+4. **Amélioration du maillage interne** : Optimiser les liens entre les pages du site pour faciliter la navigation et la réindexation par les moteurs de recherche.  
+
+Ces actions visent à améliorer la performance technique du site, essentielle pour son classement sur les moteurs de recherche [file.pdf p.7].",137.907,155.056,2,True,Le candidat reproduit exactement les points de la référence et cite les passages contextuels appropriés sans ajouter d'informations non soutenues.
+Q26,list,"Quel outil permet de tester la vitesse de chargement d'un site, et lequel suit les performances et les erreurs techniques ?",2,0.1,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.5,True,True,[8],"Pour tester la vitesse de chargement d'un site, l'outil utilisé est **PageSpeed Insights** [courS FP MASTER partie 3.pdf p.8]. 
+
+Pour suivre les performances et les erreurs techniques, l'outil est **Google Search Console** [courS FP MASTER partie 3.pdf p.8]. 
+
+Ces deux outils sont essentiels dans la gestion d'un site web pour optimiser son fonctionnement et corriger les problèmes techniques.",111.637,107.382,2,True,Le candidat reproduit exactement les informations de la référence et cite correctement les sources contextuelles.
+Q27,list,Quelles sont les grandes catégories d'outils d'analyse de données ?,2,0.053,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.5,True,True,[11],"Les grandes catégories d’outils d’analyse de données mentionnées dans le contexte sont les suivantes :  
+
+1. **Tableurs** (ex : Excel, Google Sheets) : Utilisés pour des analyses simples, création de graphiques et tableaux croisés [courS FP MASTER partie 3.pdf p.11].  
+2. **Statistiques & scripts** (ex : R, Python avec pandas/NumPy) : Adaptés aux analyses avancées et modélisation statistique [courS FP MASTER partie 3.pdf p.11].  
+3. **BI (Business Intelligence)** (ex : Power BI, Tableau, Qlik) : Spécialisés dans la visualisation et la création de tableaux de bord [courS FP MASTER partie 3.pdf p.11].  
+4. **BigData & cloud** (ex : Apache Spark, AWS, Google BigQuery) : Conçus pour gérer des volumes massifs de données [courS FP MASTER partie 3.pdf p.11].  
+5. **IA & Machine Learning** (ex : scikit-learn, TensorFlow) : Employés pour la modélisation prédictive, le clustering et le traitement du langage naturel (NLP) [courS FP MASTER partie 3.pdf p.11].  
+
+Ces catégories regroupent les outils selon leur fonctionnalité principale et leur domaine d’application.",133.989,142.425,2,True,"Le candidat reproduit exactement les catégories et exemples de la référence, avec des références contextuelles valides."
+Q28,comparison,Que signifie SPSS et quels sont ses avantages et inconvénients ?,2,0.039,0.0,1.0,1.0,1.0,0.0,0.5,0.5,0.5,0.5,True,True,[15],"SPSS (Statistical Package for the Social Sciences) est un logiciel développé par IBM, spécialisé dans l'analyse de données quantitatives [courS FP MASTER partie 3.pdf p.15]. Il permet des analyses statistiques descriptives et inférentielles, ainsi que des techniques comme la régression, les tests d'hypothèses (t de Student, ANOVA, Khi²) et les corrélations (Pearson, Spearman).  
+
+**Avantages** :  
+- **Complétude** : Il offre un large éventail d'outils pour traiter des données complexes (ex : tests statistiques avancés).  
+- **Facilité d'utilisation** : Conçu pour des utilisateurs non-programmeurs, avec une interface graphique [courS FP MASTER partie 3.pdf p.15].  
+- **Intégration** : Permet de gérer des données brutes et de générer des rapports détaillés.  
+
+**Inconvénients** (non explicitement mentionnés dans le contexte) :  
+- Le contexte ne fournit pas d'informations sur les limites ou les défauts de SPSS. Cependant, en pratique, il peut être coûteux et moins flexible pour des analyses très personnalisées par rapport à des outils comme Python ou R.  
+
+Source : [courS FP MASTER partie 3.pdf p.15].",174.24,491.27,2,False,The candidate includes disadvantages not present in the context.
+Q29,procedure,"Quelle est l'architecture de Power BI, de la source de données jusqu'au partage ?",5,0.063,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.2,True,True,[20],"L'architecture de Power BI, de la source de données jusqu'au partage, se déroule en plusieurs étapes :  
+
+1. **Sources de données** : Les données proviennent de différentes sources (fichiers, bases de données, services cloud, etc.) [courS FP MASTER partie 3.pdf p.20].  
+2. **Power Query (ETL)** : Les données sont extraites, transformées et chargées (ETL) via Power Query pour préparer les données [courS FP MASTER partie 3.pdf p.20].  
+3. **Modèle de données** : Les données sont organisées en un modèle avec des relations entre les tables, en utilisant DAX (Domain Specific Language) pour les calculs [courS FP MASTER partie 3.pdf p.20].  
+4. **Visualisations & Rapports** : Les rapports et visualisations sont créés dans **Power BI Desktop** à partir du modèle de données [courS FP MASTER partie 3.pdf p.20].  
+5. **Publication sur Power BI Service** : Les rapports sont publiés sur **Power BI Service** (en cloud) pour permettre le partage [courS FP MASTER partie 3.pdf p.20].  
+6. **Partage et collaboration** : Les rapports sont partagés, avec des fonctionnalités de collaboration, de sécurité et de rafraîchissement automatique des données [courS FP MASTER partie 3.pdf p.20].  
+
+Cette architecture permet une analyse intuitive et interactive des données, tout en facilitant le partage et la collaboration.",145.746,138.654,2,True,"Le candidat retrace fidèlement l'architecture de Power BI en suivant l'ordre et les étapes décrites dans la référence, avec des détails précis comme DAX et le partage via Power BI Service, tous appuyés par le contexte."
+Q30,list,Quelles opérations de nettoyage et de manipulation peut-on faire dans Power Query ?,1,0.075,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,True,True,[25],"Dans **Power Query**, les opérations de nettoyage et de manipulation de données incluent les suivantes, selon le contexte fourni [courS FP MASTER partie 3.pdf p.25] :
+
+1. **Supprimer des colonnes** : Éliminer des colonnes inutiles ou redondantes.  
+   *Exemple* : Supprimer la colonne ""ID interne"" si elle n’est pas nécessaire.
+
+2. **Filtrer les lignes** : Conserver uniquement les enregistrements correspondant à des critères spécifiques.  
+   *Exemple* : Filtrer les lignes où la valeur de ""Vente"" est supérieure à 1000.
+
+3. **Remplacer des valeurs** : Corriger des erreurs ou des incohérences dans les données.  
+   *Exemple* : Remplacer ""N/A"" par ""Inconnu"" dans une colonne de catégories.
+
+4. **Créer de nouvelles colonnes** : Générer des colonnes calculées à partir des données existantes.  
+   *Exemple* : Créer une colonne ""Total"" en additionnant ""Prix unitaire"" et ""Frais de livraison"".
+
+5. **Fusionner ou joindre des tables** : Combiner des tables en utilisant des clés communes (par exemple, une clé primaire et une clé étrangère).  
+   *Exemple* : Joindre une table de clients avec une table de commandes via le champ ""ID client"".
+
+Ces opérations permettent de structurer et de préparer les données avant leur analyse dans Power BI.",187.581,127.854,2,True,Le candidat reproduit exactement les points de la référence et les exemples sont cohérents avec le contexte.
