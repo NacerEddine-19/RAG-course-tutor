@@ -17,6 +17,9 @@ st.set_page_config(page_title="Evaluation", page_icon="📊", layout="wide")
 
 RESULTS_DIR = Path("eval_results")
 
+# Teal = good, amber = so-so, rust = bad, slate = neutral/compare baseline
+TEAL, SLATE, AMBER, RUST = "#0E7C86", "#9AAEB6", "#E0A458", "#C8553D"
+
 st.markdown(
     """
 <style>
@@ -92,8 +95,48 @@ def run_metrics(run, ids=None):
     return out
 
 
+_BAR_CSS = """
+<style>
+.barrow { display:flex; align-items:center; margin:5px 0; font-size:12px; }
+.barlabel { width:260px; min-width:260px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.barback { flex:1; height:14px; background:#eef2f4; border-radius:7px; position:relative; margin-left:10px; }
+.barfill { position:absolute; left:0; top:0; height:100%; background:#0E7C86; border-radius:7px; }
+.barval { width:44px; font-size:12px; margin-left:6px; text-align:right; }
+</style>
+"""
+
+
 def fmt(name, value):
     return f"{value:.2f}" if name in ("MRR", "Average correctness (0-2)") else pct(value)
+
+
+def render_bar_chart(items, height=260, color="#0E7C86", fmt_str="{:.0%}", colors=None):
+    """Horizontal bar chart as raw HTML/CSS — no Altair, works on Python 3.14 / Streamlit Cloud.
+
+    items: list of (label, value), rendered top -> bottom as given.
+    colors: optional list of hex colors, one per item.
+    """
+    if not items:
+        return
+    if colors is None:
+        colors = [color] * len(items)
+    mx = max(v for _, v in items) or 1.0
+    cards = []
+    for (label, v), c in zip(items, colors):
+        w = int((v / mx) * 100)
+        cards.append(
+            '<div class="barrow">'
+            f'<div class="barlabel">{label}</div>'
+            f'<div class="barback"><div class="barfill" style="width:{w}%; background:{c};"></div></div>'
+            f'<div class="barval">{fmt_str.format(v)}</div>'
+            "</div>"
+        )
+    inner = "".join(cards)
+    st.markdown(_BAR_CSS, unsafe_allow_html=True)
+    st.markdown(
+        f'<div style="max-height:{height}px; overflow-y:auto;">{inner}</div>',
+        unsafe_allow_html=True,
+    )
 
 
 def delta_text(name, new, old):
@@ -193,10 +236,11 @@ with tab_overview:
         for k in ks:
             rows.append({"top": f"top {k}", "measure": "Right passage found", "value": df[f"hit@{k}"].mean()})
             rows.append({"top": f"top {k}", "measure": "All gold pages found", "value": df[f"page_recall@{k}"].mean()})
-        long = pd.DataFrame(rows)
-        pivot = long.pivot(index="top", columns="measure", values="value")
-        pivot = pivot.reindex(sort_by_k(pivot.index))
-        st.bar_chart(pivot)
+        items = []
+        for k in ks:
+            items.append((f"top {k} — Right passage found", df[f"hit@{k}"].mean()))
+            items.append((f"top {k} — All gold pages found", df[f"page_recall@{k}"].mean()))
+        render_bar_chart(items)
 
     with right:
         st.markdown("**Where does the right passage land in the ranking?**")
@@ -209,7 +253,7 @@ with tab_overview:
         RANK_ORDER = ["1", "2", "3", "4", "5", "6 to 10", "Not found"]
         counts = df["first_rank"].apply(bucket).value_counts().reindex(RANK_ORDER, fill_value=0).reset_index()
         counts.columns = ["rank", "questions"]
-        st.bar_chart(counts.set_index("rank"))
+        render_bar_chart(list(zip(counts["rank"], counts["questions"])), fmt_str="{:.0f}")
 
     left, right = st.columns(2)
     with left:
@@ -217,7 +261,7 @@ with tab_overview:
         by_type = df.groupby("type")[f"hit@{main_k}"].agg(["mean", "count"]).reset_index()
         by_type["label"] = by_type["type"] + " (" + by_type["count"].astype(str) + ")"
         by_type = by_type.rename(columns={"mean": "rate"}).sort_values("rate")
-        st.bar_chart(by_type.set_index("label")["rate"])
+        render_bar_chart(list(zip(by_type["label"], by_type["rate"])))
     with right:
         st.markdown(f"**Hit@{main_k} by source document**")
         df["_source"] = df["gold"].apply(lambda g: g[0]["source"] if g else "unknown")
@@ -227,7 +271,7 @@ with tab_overview:
         shared = shared[: shared.rfind(" ") + 1]  # cut on a word boundary
         by_src["label"] = [(t[len(shared):] or t) + f" ({n})" for t, n in zip(stems, by_src["count"])]
         by_src = by_src.rename(columns={"mean": "rate"}).sort_values("rate")
-        st.bar_chart(by_src.set_index("label")["rate"])
+        render_bar_chart(list(zip(by_src["label"], by_src["rate"])))
 
     # ---- answer charts ----
     if has_answers:
@@ -243,7 +287,7 @@ with tab_overview:
             if not oos.empty:
                 checks.append(("Out-of-scope refused", oos["refused"].mean()))
             order = [c[0] for c in checks]
-            st.bar_chart(pd.DataFrame(checks, columns=["check", "rate"]).set_index("check"))
+            render_bar_chart(order and [(c[0], c[1]) for c in checks])
 
         with right:
             if has_judge:
@@ -255,11 +299,18 @@ with tab_overview:
                 grouped = tmp.groupby(["Retrieval", "Score"]).size().reset_index(name="questions")
                 pivot = grouped.pivot(index="Retrieval", columns="Score", values="questions").fillna(0)
                 # order columns from wrong to correct, rows found-then-missed
-                col_order = [c for c in ["0 wrong", "1 partial", "2 correct"] if c in pivot.columns]
-                row_order = [r for r in [f"Found in top {main_k}", "Missed"] if r in pivot.index]
-                if col_order and row_order:
-                    pivot = pivot.loc[row_order, col_order]
-                st.bar_chart(pivot)
+                score_colors = {"0 wrong": RUST, "1 partial": AMBER, "2 correct": TEAL}
+                items = []
+                item_colors = []
+                for ridx in [f"Found in top {main_k}", "Missed"]:
+                    if ridx not in pivot.index:
+                        continue
+                    for cidx in ["0 wrong", "1 partial", "2 correct"]:
+                        if cidx not in pivot.columns:
+                            continue
+                        items.append((f"{ridx} — {cidx}", int(pivot.loc[ridx, cidx])))
+                        item_colors.append(score_colors[cidx])
+                render_bar_chart(items, fmt_str="{:.0f}", colors=item_colors)
                 st.caption("Wrong answers when the passage was found point to the prompt or the model. "
                            "Wrong answers when it was missed point to retrieval.")
             else:
@@ -372,9 +423,14 @@ with tab_compare:
                 rows.append({"top": f"top {k}", "run": "Baseline", "value": before[f"hit@{k}"].mean()})
                 rows.append({"top": f"top {k}", "run": "Selected run", "value": now[f"hit@{k}"].mean()})
             long = pd.DataFrame(rows)
-            pivot = long.pivot(index="top", columns="run", values="value")
-            pivot = pivot.reindex(sort_by_k(pivot.index))
-            st.bar_chart(pivot)
+            items = []
+            item_colors = []
+            for t in sort_by_k(pivot.index):
+                for run_name in ["Baseline", "Selected run"]:
+                    if run_name in pivot.columns:
+                        items.append((f"{t} — {run_name}", float(pivot.loc[t, run_name])))
+                        item_colors.append(SLATE if run_name == "Baseline" else TEAL)
+            render_bar_chart(items, colors=item_colors)
 
             # questions whose retrieval changed
             k_cmp = 5 if 5 in common_ks else common_ks[-1]
