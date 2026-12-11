@@ -91,17 +91,31 @@ def get_db():
         raise RuntimeError(msg)
 
 
-@lru_cache(maxsize=1)
-def get_llm():
-    api_key = os.getenv("LLM_API_KEY")
+def _secret(key):
+    """Read a value from st.secrets if available, else None.
+    Safe to call outside Streamlit (returns None if secrets aren't loaded)."""
+    try:
+        return st.secrets.get(key)
+    except Exception:
+        return None
+
+
+def get_llm(api_key=None):
+    """Create an OpenAI-compatible LLM client.
+
+    Key priority: explicit argument > LLM_API_KEY env var > st.secrets["LLM_API_KEY"].
+    Raises RuntimeError if no key is found anywhere.
+    """
     if not api_key:
-        # Streamlit Community Cloud secrets: add them via Settings → Secrets UI.
-        api_key = st.secrets.get("LLM_API_KEY")
+        api_key = os.getenv("LLM_API_KEY")
     if not api_key:
-        msg = "LLM_API_KEY is missing. Copy env.example to .env and fill it in."
+        api_key = _secret("LLM_API_KEY")
+    if not api_key:
+        msg = ("No LLM API key found. Set LLM_API_KEY in .env (local) or in "
+               "Streamlit Cloud Settings → Secrets, or paste your Groq key in the app sidebar.")
         print(f"[RAG] {msg}")
         raise RuntimeError(msg)
-    base_url = os.getenv("LLM_BASE_URL") or st.secrets.get("LLM_BASE_URL")
+    base_url = os.getenv("LLM_BASE_URL") or _secret("LLM_BASE_URL")
     try:
         return OpenAI(base_url=base_url, api_key=api_key)
     except Exception as exc:
@@ -351,8 +365,12 @@ Rules:
 - Reply in the same language as the student's question."""
 
 
-def answer(course, question, history=None):
-    """Return (passages_used, stream_of_tokens)."""
+def answer(course, question, history=None, api_key=None):
+    """Return (passages_used, stream_of_tokens).
+
+    api_key: explicit LLM key (from the app sidebar). Falls back to env then
+    st.secrets inside get_llm() if not provided.
+    """
     try:
         passages = retrieve(course, question)
     except Exception as exc:
@@ -370,14 +388,15 @@ def answer(course, question, history=None):
     )
 
     try:
-        llm = get_llm()
+        llm = get_llm(api_key=api_key)
     except Exception as exc:
         msg = f"LLM client not available: {exc}"
         print(f"[RAG] {msg}")
         raise RuntimeError(msg)
+    model = os.getenv("LLM_MODEL") or _secret("LLM_MODEL") or "openai/gpt-oss-120b"
     try:
         stream = llm.chat.completions.create(
-            model=os.getenv("LLM_MODEL"),
+            model=model,
             messages=messages,
             temperature=0.2,
             stream=True,

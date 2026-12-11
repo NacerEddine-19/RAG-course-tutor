@@ -74,6 +74,31 @@ RAG/
 
    > ⚠️ Never commit `.env`. It contains your API key and is already in `.gitignore`.
 
+   ### Running on Streamlit Community Cloud (public demo)
+
+   Streamlit Cloud **does not read `.env`**. Add your key via the app's
+   **Settings → Secrets** UI instead:
+
+   ```toml
+   LLM_API_KEY = "gsk_..."
+   LLM_BASE_URL = "https://api.groq.com/openai/v1"
+   LLM_MODEL = "openai/gpt-oss-120b"
+   ```
+
+   `.streamlit/secrets.toml` is gitignored — **never commit real keys to GitHub**.
+   See `.streamlit/secrets.toml.example` for a template.
+
+   ### Public demo: visitors bring their own key
+
+   If no key is set via `.env` or Streamlit secrets, the app shows a
+   **"Enter your Groq API key"** box in the sidebar. Visitors paste their own
+   free Groq key (from https://console.groq.com) — it stays in their browser
+   session only and is **never saved to disk or GitHub**. This keeps your demo
+   public without exposing your key.
+
+   When a key *is* configured in secrets, the sidebar shows an optional
+   override field so anyone who wants to use their own key can.
+
 4. **Add your course PDFs**
    Put PDFs into `courses/<course name>/`. Each sub-folder becomes one course in the sidebar.
 

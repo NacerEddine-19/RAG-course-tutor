@@ -2,6 +2,7 @@
 app.py - the Streamlit interface. Run with:  streamlit run app.py
 """
 import html
+import os
 import time
 
 import streamlit as st
@@ -81,14 +82,49 @@ with st.sidebar:
             st.error(f"Indexing failed: {e}")
         chunks = rag.indexed_chunks(course)
 
-# ----------------------------------------------------------------------------
-# Main area: chat
-# ----------------------------------------------------------------------------
+    st.divider()
+    st.subheader("🔑 LLM API Key")
+
+    # A key pre-configured via env var or Streamlit Cloud Settings → Secrets
+    # means visitors don't need to paste their own.
+    configured_key = os.getenv("LLM_API_KEY")
+    if not configured_key:
+        try:
+            configured_key = st.secrets.get("LLM_API_KEY")
+        except Exception:
+            configured_key = None
+
+    if configured_key:
+        st.success("Using API key from environment / Streamlit secrets.")
+        user_key = st.text_input(
+            "Override with your own key (optional)",
+            type="password",
+            help="Your key stays in this browser session only and is never saved."
+        )
+        api_key = user_key or configured_key
+    else:
+        user_key = st.text_input(
+            "Enter your Groq API key",
+            type="password",
+            help="Get a free key at https://console.groq.com. "
+                 "It stays in this session only — never saved to disk or GitHub."
+        )
+        api_key = user_key
+        if not user_key:
+            st.warning(
+                "No LLM API key found. Paste your Groq key above, or add "
+                "LLM_API_KEY to Streamlit Cloud Settings → Secrets."
+            )
 st.title(course)
 st.caption("Ask anything about this course. Answers come from your PDFs only.")
 
 if chunks == 0:
     st.info("Add PDFs to this course's folder." if not pdfs else "Click **Index PDFs** in the sidebar to start.")
+    st.stop()
+
+# A working LLM key is required before anyone can ask questions.
+if not api_key:
+    st.info("👈 Enter your Groq API key in the sidebar to start asking questions.")
     st.stop()
 
 # One separate conversation per course, kept while the page stays open.
@@ -113,7 +149,7 @@ if question := st.chat_input(f"Ask about {course}"):
             with st.status("Traitement de votre question…", expanded=True) as status:
                 t0 = time.perf_counter()
                 st.write("🔍 Recherche des passages pertinents…")
-                passages, stream = rag.answer(course, question, past)
+                passages, stream = rag.answer(course, question, past, api_key=api_key)
                 t1 = time.perf_counter()
                 st.write(f"✍️ Génération de la réponse… ({t1 - t0:.1f}s de recherche)")
                 text = st.write_stream(rag.stream_text(stream))

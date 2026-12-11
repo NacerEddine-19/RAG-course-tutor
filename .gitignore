@@ -30,3 +30,4 @@ Thumbs.db
 
 # Course PDFs are committed so the demo course ships with the repo.
 # Add more courses locally under courses/<name>/.
+/courses/Securite
